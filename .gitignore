@@ -20,3 +20,13 @@ Thumbs.db
 
 # CI export temp board
 _ci_onboard.*
+
+# KiCad per-user project state
+*.kicad_prl
+_autosave*
+
+# Python
+__pycache__/
+
+# Overlays drawn on third-party teardown photos (52Audio): check licence before publishing
+docs/layout/main-l-outline-overlay-*.jpg

@@ -1,10 +1,38 @@
 (version 1)
-# JLCPCB 4-layer capabilities: 0.3/0.15 mm vias, 0.1 mm track/space (project defaults are kept looser at 0.15/0.15)
-# Plated pad holes keep 0.5 mm to any other hole
+# MAIN L: 6-layer, 0.8 mm, JLCPCB multilayer capabilities (checked 2026-12, jlcpcb.com/capabilities/pcb-capabilities):
+#   track/space 0.09/0.09 mm, via 0.25/0.15 mm absolute minimum (0.45/0.2 preferred),
+#   via hole-to-hole 0.2 mm, pad hole-to-hole 0.45 mm, copper to routed edge 0.2 mm.
+#   Vias are epoxy filled and capped on 6 layers, so via-in-pad is allowed. No blind or buried vias.
+# The board minimums in the project file are those absolute limits. The rules below keep
+# the fine geometry where it is needed (under the 0.35 mm codec) and looser values elsewhere.
+
+# Plated pad holes keep 0.45 mm to any other hole
 (rule pad_hole_to_hole
   (condition "A.Type == 'Pad' || B.Type == 'Pad'")
-  (constraint hole_to_hole (min 0.5mm)))
+  (constraint hole_to_hole (min 0.45mm)))
+
 # The ESP32-S31-WROOM-1 thermal vias (0.6/0.2 mm, 1.4 mm grid) are part of the module land pattern
 (rule s31_thermal_vias
   (condition "A.Type == 'Pad' && A.Fields['Footprint'] == 'openheadphone_jlc:ESP32-S31-WROOM-1' && A.Pad_Number == '41'")
   (constraint hole_to_hole (min 0.25mm)))
+
+# Minimum-size vias (0.25/0.15) and 0.09 mm tracks only inside the codec fan-out
+(rule small_vias_only_under_codec
+  (condition "A.Type == 'Via' && !A.intersectsCourtyard('U504')")
+  (constraint via_diameter (min 0.4mm))
+  (constraint hole_size (min 0.2mm)))
+(rule fine_tracks_only_under_codec
+  (condition "A.Type == 'Track' && !A.intersectsCourtyard('U504')")
+  (constraint track_width (min 0.1mm)))
+(rule codec_fanout_clearance
+  (condition "A.intersectsCourtyard('U504') && B.intersectsCourtyard('U504')")
+  (constraint clearance (min 0.09mm)))
+
+# No blind, buried or micro vias on this board
+(rule no_blind_buried_vias
+  (condition "A.Via_Type == 'Blind' || A.Via_Type == 'Buried' || A.Via_Type == 'Micro'")
+  (constraint disallow via))
+
+# Routed slots and holes: keep copper 0.3 mm away from the board edge (JLCPCB minimum is 0.2)
+(rule edge_clearance
+  (constraint edge_clearance (min 0.3mm)))

@@ -1,0 +1,301 @@
+(footprint "JUSHUO_AFC01-S04FCA-00_1x04-1MP_P0.50mm_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "JUSHUO AFC01-S04FCA-00 FFC/FPC connector, 4 pins, 0.5 mm pitch, H=2.0 mm, right angle, bottom contact, front flip lock; FFC enters from +Y side, contacts facing the PCB. Land pattern from JUSHUO customer drawing AFC01-S**F**-00 rev A (datasheets/jushuo-afc01-drawing.pdf): DIM A=1.5, DIM C=6.4")
+	(tags "FFC FPC connector 0.5mm JUSHUO AFC01 bottom contact flip lock")
+	(property "Reference" "REF**"
+		(at 0 -4.53 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "18989a55-5cc1-4006-a9b8-a1d519f0d40b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "JUSHUO_AFC01-S04FCA-00_1x04-1MP_P0.50mm_Horizontal"
+		(at 0 6.22 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "15547173-b320-4d19-8560-83b1558f6e51")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "${KIPRJMOD}/datasheets/jushuo-afc01-drawing.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "40f2579d-2712-46eb-9d72-539d40c2a45c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1905)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6952dc51-f51d-4894-b818-ae4aeed58638")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1905)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.2 -2.33)
+		(end 3.2 3.02)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "30e688e9-6f43-4ed8-a09a-e1ca5f9c3ff0")
+	)
+	(fp_line
+		(start -2.9 2.02)
+		(end 2.9 2.02)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7ee6a2f3-8af6-47ca-804f-927328d4b1e7")
+	)
+	(fp_line
+		(start -1.25 -2.33)
+		(end -0.75 -1.63)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1ba19261-ae8e-4ff7-b073-fb47ac39c79d")
+	)
+	(fp_line
+		(start -0.75 -1.63)
+		(end -0.25 -2.33)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b072b55f-c5e9-41dd-8949-b40cffa517bd")
+	)
+	(fp_line
+		(start 0 4.62)
+		(end 0 3.22)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "379e4183-29a1-407e-86e9-2fc081ab0748")
+	)
+	(fp_line
+		(start 0 3.22)
+		(end -0.4 3.72)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "94b2ca01-25f7-476f-b300-9dca529829de")
+	)
+	(fp_line
+		(start 0 3.22)
+		(end 0.4 3.72)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ff4bc7d2-d86c-41ac-93a7-927a8aa86c4a")
+	)
+	(fp_text user "FFC"
+		(at 0 5.12 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c31d6df0-7433-4a5c-a6a3-cacd0afd521a")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(fp_line
+		(start -3.31 -2.44)
+		(end -1.2 -2.44)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ee4e56d9-facf-4064-bf89-f07c2e650d7e")
+	)
+	(fp_line
+		(start -1.2 -2.44)
+		(end -1.2 -3.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2af11238-7993-4f88-a4aa-f78937ac6676")
+	)
+	(fp_line
+		(start 3.31 -2.44)
+		(end 1.2 -2.44)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cfc3d201-ecb6-40db-bac5-e6f0d5a6bfd4")
+	)
+	(fp_line
+		(start -3.31 -2.44)
+		(end -3.31 -1.05)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "050cdb00-2173-48ab-b9d1-5c2fd7cceb50")
+	)
+	(fp_line
+		(start 3.31 -2.44)
+		(end 3.31 -1.05)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ef44d23a-ab8f-40a5-a522-bd959e535f00")
+	)
+	(fp_line
+		(start -3.31 1.05)
+		(end -3.31 3.13)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "98e98198-c026-48e5-ba74-cadcd51ea760")
+	)
+	(fp_line
+		(start 3.31 1.05)
+		(end 3.31 3.13)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "51040486-6b3d-493c-8528-2c1cef993738")
+	)
+	(fp_line
+		(start -3.31 3.13)
+		(end 3.31 3.13)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c308a082-1c6b-409d-a2bc-57e3a209f830")
+	)
+	(fp_line
+		(start -0.6 3.38)
+		(end 0.6 3.38)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0d79fa9f-5b1f-4e5c-b310-ec1fd89598b8")
+	)
+	(fp_poly
+		(pts
+			(xy -3.7 -2.58)
+			(xy -1.4 -2.58)
+			(xy -1.4 -3.58)
+			(xy 1.4 -3.58)
+			(xy 1.4 -2.58)
+			(xy 3.7 -2.58)
+			(xy 3.7 3.52)
+			(xy -3.7 3.52)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d86c03e1-77ba-4549-a87a-2b083396bc6a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "09daf80a-e3d0-42a6-ba8e-30c1bb1a78e7")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.75 -2.68)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0b07d9d8-1b6c-4386-afc9-ee5c57f39ad1")
+	)
+	(pad "2" smd rect
+		(at -0.25 -2.68)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c59aef2f-4f8f-4030-a905-7aaeb5fd6574")
+	)
+	(pad "3" smd rect
+		(at 0.25 -2.68)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ced141a7-499a-45a7-abb9-138ac273c7b7")
+	)
+	(pad "4" smd rect
+		(at 0.75 -2.68)
+		(size 0.3 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d48ae541-40ab-41be-9260-fc0e959192b3")
+	)
+	(pad "MP" smd rect
+		(at -2.45 0)
+		(size 2 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4755cc61-ec5e-47e2-b827-9a0cdc6d300f")
+	)
+	(pad "MP" smd rect
+		(at 2.45 0)
+		(size 2 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3648ff01-fca0-46ba-b6f7-3ec5b7a0091a")
+	)
+	(embedded_fonts no)
+)

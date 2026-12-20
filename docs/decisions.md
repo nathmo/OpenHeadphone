@@ -1,0 +1,208 @@
+# Design decisions, rev A
+
+Every trade-off made while turning the [README brief](../README.md) into a schematic, written so you can overrule any of them. Each entry says what was chosen, what it buys, what it costs, and what the alternative is.
+
+Nothing here has been built or measured. Donor facts come from published teardowns and photos ([teardown worksheet](teardown/sony-wh-1000xm4.md)), not from a real unit. Anything marked **assumed** must be checked with a multimeter on a real XM4 before boards are ordered.
+
+## Reviewed on 2026-12-20
+
+| # | Your answer | What changed |
+|---|---|---|
+| D1 | Two boards are fine. Draw both in one project, with the cable as a symbol | One KiCad project, sheet 1 shows both boards and the cable (see D1) |
+| D2 | Full-Speed USB is plenty | Nothing. Closed |
+| D3 | Aux only when powered is acceptable | Nothing. Closed (the "why not bypass all the time" question is answered in D3) |
+| D7 | Drop touch | The right-cup microcontroller, its always-on regulator and the touch connector are gone |
+
+## Still open: what I would look at first
+
+| # | Decision | Why you should care |
+|---|---|---|
+| D4 | ADAU1787 codec | Best documented, one chip for both ears. Not stocked at LCSC, needs a 6-layer board with via-in-pad, and needs one binary blob exported from ADI's closed tool |
+| D7 | No touch: two buttons control everything | Play, pause, volume and skip become multi-press gestures on the left cup, or stay on the phone |
+| D8b | The full parts list does not fit the left board | microSD next to the radio module is the problem. Decide where the SD socket goes before layout continues |
+| D9 | Every donor pinout is a guess | The schematic is complete, but the pin order on five connectors and eighteen solder pads is unverified |
+
+## D1. Two boards: MAIN L (left cup) and SUB R (right cup)
+
+**Finding.** The brief assumed one main board next to the battery and USB-C port. The service manual and teardown photos show otherwise:
+
+- Left cup: the main board ("MAIN L", about 32 × 37 mm) with Sony's Bluetooth SoC and ANC chip, plus the buttons, aux jack, proximity sensor, three call mics and NFC.
+- Right cup: a crescent-shaped board ("SUB R") with the charger, fuel gauge and touch controller, next to the battery, the USB-C daughterboard and the touch panel.
+- One 14-wire cable through the headband joins them. It cannot be replaced without rebuilding the headband.
+
+**Decision.** Replace both boards. Because we own both ends of the 14-wire cable, we choose what each wire carries, so Sony's unknown cable pinout stops mattering.
+
+| | Replace both (chosen) | Replace MAIN L only, keep Sony's SUB R |
+|---|---|---|
+| Unknowns | Connector part numbers only | Sony's cable pinout, the protocol of Sony's touch MCU, how its charger is controlled |
+| "Works while charging" | Ours to design | Depends on reverse-engineering Sony's board |
+| Cost | Two PCBs, two assembly orders | One |
+| Firmware | ESP32 only | ESP32 plus a reverse-engineered protocol |
+
+**Consequence.** Two boards in one KiCad project. Sheet 1 shows the SUB R block, its relay connector J801, the cable W1, MAIN L's relay connector J1 and the MAIN L blocks, wire for wire.
+
+- **The cable is a symbol, W1.** It is marked "not on a board, not in the BOM": it documents the donor harness and is the only thing that joins the two boards.
+- **The two boards share no net.** SUB R's ground and system rail are named GND_R and VSYS_R. Electrically they are GND and VSYS, but only through the cable. With one shared name KiCad would ask for a copper connection between two separate boards forever.
+- **Each relay connector is drawn with both sides of its contacts**: board side towards the circuit, mating side towards W1. KiCad compares symbol pins by number and so reports these two symbols as "different from the library". Those two warnings are excluded in the project file, with a comment.
+- **One PCB file holds both boards.** Only MAIN L has an outline. The 45 SUB R footprints sit in a grid below it until the right-cup board can be measured. When both are routed, each board is exported on its own for ordering (JLCPCB charges extra for two designs in one file).
+
+## D2. Where the ESP32 lives, and what that does to USB
+
+The USB-C port is in the right cup. The ESP32-S31 module (18 × 25.5 mm) only fits on the left board: the right board is a 10 to 16 mm wide crescent beside the battery.
+
+| | ESP32 on MAIN L, left (chosen) | ESP32 on a new right-cup board |
+|---|---|---|
+| Fit | Known outline, same place Sony put its radio and antenna | Unknown cavity. The module is wider than the stock board |
+| USB | D+/D− run through about 40 cm of thin unshielded wire. Expect Full-Speed only | Short, proper 90 Ω pair: High-Speed |
+| Audio | Codec next to the ESP32, as in the stock design | Digital audio would have to cross the headband |
+| Cable budget | 14 wires are just enough (table below) | Also just enough, but everything on the left then needs an I/O expander |
+
+**Accepted (2026-12-20): Full-Speed is plenty.** The paragraph below is kept for the numbers.
+
+**Why you should care.** USB headset (48 kHz both ways) and the serial config port work fine at Full-Speed. Mass storage does not: about 1 MB/s, so the README's "10 GB in minutes" becomes about 3 hours. Mitigations in rev A: none in hardware. The practical answers are Wi-Fi sync (the S31 has Wi-Fi 6) or taking the card out. The schematic also has a DNP option to route USB to the ESP32's Full-Speed-only pins, in case the ROM bootloader misbehaves trying High-Speed on this cable.
+
+**What would change my mind.** A real teardown showing that an 18 mm wide module fits in the right cup. Then the right board becomes the brain and USB is High-Speed.
+
+### The 14 wires
+
+| Wire | Signal | Wire | Signal |
+|---|---|---|---|
+| 1, 2 | VSYS (battery / USB power, always live) | 9 | SUB_INT_N (open drain: plugging USB wakes the left board) |
+| 3, 4 | GND | 10, 11 | Right driver + and − (differential) |
+| 5, 6 | USB D+, D− | 12 | Right feedforward mic |
+| 7, 8 | I2C SDA, SCL (100 kHz) | 13 | Right feedback mic |
+| | | 14 | Mic ground return |
+
+The right-side mic signals travel next to USB and I2C. Sony's design does the same, but with a quieter bus. Expect to keep I2C traffic low while ANC runs.
+
+## D3. Aux input: through an ADC, works only when powered
+
+**Accepted (2026-12-20):** aux only works while the headphone is on.
+
+**Decision.** Aux goes jack → small stereo ADC (ES7243E) → ESP32 → codec, so EQ and ANC apply to it. There is no path from the jack to the drivers that works without power.
+
+**Why not leave the jack wired to the drivers all the time?** Because the codec's amplifier is wired to the same drivers, and the two would fight:
+
+- The codec drives each driver differentially: both driver wires carry signal, neither is ground. The jack is ground-referenced. Wiring them together shorts one amplifier output per ear to the cable's ground.
+- With the headphone on, the amplifier (a fraction of an ohm) and the phone at the other end of the cable would drive each other.
+- With the headphone off, the unpowered codec's outputs clamp anything above about 0.3 V, so loud passages distort.
+
+So a bypass needs something that disconnects the amplifier: a relay (two of them, 10 × 6.5 × 5.65 mm each, on a board whose tallest stock parts are about 2 mm) or analog switches that pass audio with no supply, which are rare and were not verified.
+
+**What the bypass would buy:** wired listening with a flat battery, and nothing else. With the battery at 1 % the powered path already works, and it works while charging.
+
+**If it is ever wanted:** the jack and driver wires are hand-soldered, so a small relay board can go in line with them later. Test pads for the aux and driver lines are on MAIN L.
+
+## D4. ANC codec: one ADAU1787
+
+| | ADAU1787 (chosen) | 2 × ADAU1860 | JieLi AC7006, Renesas DA7414 |
+|---|---|---|---|
+| Channels | 4 ADC + 2 DAC: both ears in one chip | 3 ADC + 1 DAC each: two chips | not evaluated in depth |
+| Documentation | Full register and filter-memory map in the datasheet | 30-page datasheet, no register map | closed SDK / datasheet not public |
+| Mic inputs | 4 analog + 4 PDM: matches the donor's 4 electret ANC mics + 3 digital call mics exactly | more, with better SNR | |
+| Price, stock (Dec 2026) | about $8 at LCSC but **0 in stock**, about $22 at DigiKey | $12.92 each at LCSC, 68 in stock | $0.46 (AC7006) |
+| Package | 42-ball WLCSP, 0.35 mm pitch | two 56-ball WLCSPs | |
+
+**Costs you should know about.**
+
+- **Sourcing.** Like the ESP32-S31, it has to be bought elsewhere and consigned to JLCPCB, or ordered through their global sourcing.
+- **PCB cost and risk.** A 0.35 mm WLCSP cannot be fanned out with tracks between pads. It needs vias in the pads. JLCPCB includes filled via-in-pad on 6-layer boards, so MAIN L is 6 layers. No blind or buried vias. This sits at the edge of what JLCPCB makes: 0.20 mm lands, a 0.10 mm solder-mask web (their minimum, green mask only), ENIG finish required, and their smallest via pad (0.25 mm) is larger than the land, so the lands that carry a via grow and the gap to the neighbours drops to about 0.10 mm. Expect to ask JLCPCB to confirm before ordering, and expect the first batch to be a yield experiment.
+- **Openness.** Filter coefficients are plain numbers at documented addresses, so tuning can be done with open tools. The routing program inside the fast path ("which block feeds which") is only produced by ADI's free but closed SigmaStudio. Plan: export it once and ship it as a 64-word blob.
+- **Mic bias.** The codec provides at most 1.63 V of bias. The stock value is unknown. If Sony's capsules need more, the bias resistors change, not the board.
+
+## D5. Voice mics and level shifting
+
+- The three call mics are believed to be digital (PDM) at 1.8 V, on one flex. They go to the codec's digital mic inputs and reach the ESP32 over the same I2S link as everything else. No extra chip. **Assumed:** if they turn out to be analog, rev A has no input for them.
+- The ESP32-S31 module's pins are 3.3 V only and the codec's are 1.8 V only, so there is a small level shifter on I2S and one on I2C. Two extra parts on a crowded board, no way around it with this module.
+
+## D5b. Proximity (wear) sensor on the 1.8 V bus
+
+The donor's wear sensor is on its own 6-wire flex. Its part number is unknown, and Sony's logic around it is 1.8 V. So it is powered from the codec's 1.8 V rail and talks over the 1.8 V side of the codec's I2C level shifter, with a one-transistor level shifter on its interrupt line.
+
+- Buys: an unknown 1.8 V part is never exposed to 3.3 V, and an unpowered sensor cannot hang the bus shared with the charger and the touch controller.
+- Costs: wear detection only works while the audio rail is on. That is fine while the headphone is in use, but it cannot wake the headphone from standby.
+- **Assumed:** the flex pinout and that the sensor is a 1.8 V I2C part. A DNP resistor allows a 3.3 V supply if it is not.
+
+## D6. Power
+
+| Choice | Buys | Costs | Alternative |
+|---|---|---|---|
+| **BQ25180** linear charger with power path, on SUB R | No switching noise near the ANC mics. Everything runs from USB while charging | Tiny 8-ball package. Gets warm: charge current set to 400 mA (about 3 h). Needs firmware to charge at more than 10 mA | BQ24074: charges with no firmware at all, no status over I2C |
+| **MAX17048** fuel gauge | No sense resistor, 3 µA | Estimates from voltage only, no current reading | BQ27421 (Sony's choice), more accurate, more parts |
+| **TPS63802 buck-boost** for 3.3 V, on MAIN L | Uses the whole battery, rides through voltage dips on the long thin cable | A 2 MHz switcher on the same board as the codec. A GPIO forces fixed-frequency mode while ANC runs | LDO: silent, but the radio browns out below about 3.5 V battery, wasting a third of the cell |
+| **TPS7A20** low-noise LDO for the codec's 1.8 V | Clean analog rail, switched off by the ESP32 when audio is off | About 150 mA peak burned linearly from 3.3 V | none worth it |
+| Soft power latch on MAIN L | About 10 to 15 µA when off, plus about 7 µA for the charger and gauge on SUB R. Power button or plugging USB starts the board with no firmware involved | No hardware long-press reset: a hung ESP32 is recovered by the charger's 40 s watchdog. The board cannot switch off while the button is held. It starts once when the battery is first connected | RC reset on the button later |
+
+Estimated battery life on the donor's 1100 mAh cell: 8 to 10 h with Bluetooth and ANC, 12 to 14 h for SD playback with the radio off. Estimates, not measurements. The stock XM4 does about 30 h: the S31 is a Wi-Fi-class chip and this is the price.
+
+## D7. No touch panel
+
+**Decided (2026-12-20): touch is dropped.** The donor's touch panel flex stays unplugged.
+
+Sony reads the panel with a second microcontroller next to the battery, and rev A did the same until this review. Dropping it removes from SUB R:
+
+- the ATSAMD21 microcontroller, so there is no second firmware and no programming pads,
+- its always-on 3.3 V regulator,
+- the 22-pin touch connector and its 22 series resistors.
+
+SUB R is now a charger, a fuel gauge, connectors and one transistor. That transistor pulls the wake wire for about a second when USB is plugged in, which starts the left board with no firmware running.
+
+**What it costs.**
+
+- **Controls.** The XM4 has only two buttons, both on the left cup: power and CUSTOM. Play, pause, volume and skip were on the touch panel. They become multi-press and long-press gestures on those two buttons, or stay on the phone. That is firmware work, and it is worth deciding the gesture map early.
+- **Charge light.** The red LED by the USB port was driven by the microcontroller. It is now lit whenever USB power is present. Charging and full are shown by the two LEDs on the left cup.
+- **Charger and gauge alerts.** Their interrupt pins go to test pads. The ESP32 polls both chips over I2C about once a second instead.
+
+**If touch is wanted back,** the 14 cable wires do not change: a touch controller would sit on the same I2C bus and share the wake wire.
+
+## D8. microSD on MAIN L
+
+A push-push socket (Hirose DM3AT, about 14 × 15 mm) on the left board, on the SDIO pins the S31 dictates. It takes roughly a sixth of one side of the board. Whether the card is reachable without opening the cup is unknown until a real teardown. If it is not, cards are loaded over USB or Wi-Fi, and D2 makes USB slow.
+
+## D8b. Layout status: outline traced, parts placed, not routed
+
+What exists for MAIN L ([details](layout/main-l-layout.md)):
+
+- **Outline** traced from a flat teardown photo: 31.9 × 36.6 mm, five holes, good to about 1.1 mm. Top and bottom photos agree within 0.33 mm.
+- **Stack-up and rules**: 6 layers, 0.8 mm, through vias only, JLCPCB limits.
+- **All 244 MAIN L footprints imported** from the schematic, parity clean. (The 45 SUB R footprints are in the same file, set aside below the board.)
+- **A placement study**, parts on both sides, connectors and wire pads at the stock positions.
+
+**Verdict: the full parts list does not fit.** Both sides are over 80 % full and 57 footprints have no place: 35 test pads, 20 not-fitted options, and 2 real parts (the BOOT switch and one SD capacitor). One-sided assembly is out of the question: the placed parts need 1642 mm² and one side offers 1100 mm².
+
+| Way out | Frees | Costs |
+|---|---|---|
+| Move the microSD socket off this board (D8) | about 280 mm²: nearly everything then fits | SD needs its own small board or flex, or goes away |
+| Drop spare-GPIO test pads and the BOOT switch, shrink the other test pads | most of the 153 mm² of pads | Harder bring-up and debugging |
+| 0201 passives | not calculated | No hand rework |
+| Smaller flex connectors | a few mm² each | The Jushuo parts are already bigger than Sony's and overlap the board edge by 0.1 mm |
+
+**I did not route it, on purpose.** The outline is uncertain by more than a connector pitch, every donor pinout is a guess, and the parts list has to shrink first. A routed board today would be redone from scratch after the first real teardown. The scripts that produced the outline, import and placement are re-runnable, so that work is not lost.
+
+**Why you should care.** The SD card is one of the four headline features, and it is the part that does not fit next to an 18 × 25 mm radio module. This is the decision to make before layout continues. The module is also 3.1 mm tall where Sony's parts are about 2 mm: if the cavity does not allow that, the alternative is the bare ESP32-S31 chip with its own antenna design, which costs the pre-certified radio.
+
+The fabrication files in `exports/` (Gerbers, placement) come from this unrouted study. **Do not order them.**
+
+## D9. What is assumed about the donor
+
+| Item | Status |
+|---|---|
+| Board outlines | MAIN L estimated from a flat photo at about 17.5 px/mm: 32.3 × 36.6 mm, ±1.5 mm. SUB R only seen in perspective: not drawable yet |
+| Relay cable connector | 14 pins at about 0.8 mm, looks like JST SUR. Brand not confirmed |
+| Button, call-mic, proximity, USB and thermistor flexes | Pin counts from photos or the manual. **Pinouts invented.** Each has a note on the schematic |
+| Solder pads (drivers, ANC mics, jack, NFC) | Count matches the manual. Order on the board unknown |
+| ANC mics | Analog electret capsules (service manual). Bias voltage unknown |
+| Drivers | About 16 Ω (from the wired, power-off spec) |
+| Battery | 1100 mAh with its own protection board. Connector type unknown |
+| USB daughterboard | Carries the receptacle and Sony's protection parts. Whether it already has CC resistors is unknown, so ours are DNP |
+| Cavity height | Unknown. The S31 module is 3.1 mm tall, the stock parts about 2 mm |
+
+## Changes to the README brief
+
+The README's feature list is updated to match what was accepted on 2026-12-20:
+
+- "USB 2.0 High-Speed: a 10 GB library in minutes" → Full-Speed (D2).
+- "3.5 mm aux: passive bypass when the battery is dead" → aux works when powered (D3).
+- "Touch panel" → no touch, two buttons (D7).
+- "A board" → two boards (D1).
+- Battery is 1100 mAh, not 1000.

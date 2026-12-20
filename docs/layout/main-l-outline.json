@@ -1,0 +1,346 @@
+{
+ "board": "Sony WH-1000XM4 MAIN L (stock), estimate for the OpenHeadphone MAIN L replacement",
+ "status": "PHOTO ESTIMATE, not measured. Do not order boards before a real board is measured with calipers.",
+ "units": "mm",
+ "frame": "origin = top-left corner of the outline bounding box, top view (side seen with the outer cover removed), X right, Y down",
+ "uncertainty_mm": {
+  "overall_size": 1.1,
+  "feature_position": "about 1.0 (scale 2.5 % of the distance from the origin, plus 0.2 edge reading, plus lens/tilt effects up to 0.3)",
+  "largest_hole_disagreement_between_photos": 0.33
+ },
+ "source": {
+  "photos": [
+   "wh1000xm4_tear_13.jpg (top)",
+   "wh1000xm4_tear_15.jpg (bottom)"
+  ],
+  "credit": "52Audio teardown, via thewalkmanblog.com/2020/08/23/sony-wh-1000xm4-teardown-by-52audio/",
+  "px_per_mm_top": 17.4,
+  "px_per_mm_bottom": 17.8,
+  "scale_tolerance": 0.025,
+  "scale_references_top": [
+   {
+    "what": "KEY FPC, 10 contacts, 9 pitches of 0.5 mm (intensity peaks)",
+    "px": 78.1,
+    "mm": 4.5,
+    "px_per_mm": 17.36
+   },
+   {
+    "what": "DMIC FPC, 10 contacts, 9 pitches of 0.5 mm",
+    "px": 79.0,
+    "mm": 4.5,
+    "px_per_mm": 17.56
+   },
+   {
+    "what": "relay header, 14 leads, 13 pitches of 0.8 mm (JST SUR assumed)",
+    "px": 179.0,
+    "mm": 10.4,
+    "px_per_mm": 17.21
+   },
+   {
+    "what": "tantalum 'A9 100 6V' length, EIA 3528 with terminals (3.5 +-0.2)",
+    "px": 64.0,
+    "mm": 3.5,
+    "px_per_mm": 18.29
+   },
+   {
+    "what": "tantalum width (2.8 +-0.2)",
+    "px": 48.0,
+    "mm": 2.8,
+    "px_per_mm": 17.14
+   },
+   {
+    "what": "RF test receptacle body, MHF4 class (2.0 + leads, weak)",
+    "px": 38.0,
+    "mm": 2.2,
+    "px_per_mm": 17.27
+   }
+  ],
+  "scale_references_bottom": [
+   {
+    "what": "proximity FFC, 6 contacts, 5 pitches of 0.5 mm, read along its 52 deg axis",
+    "px": 44.6,
+    "mm": 2.5,
+    "px_per_mm": 17.84
+   },
+   {
+    "what": "board width equal to the top photo (566 px vs 557.5 px at 17.4)",
+    "px": 566.0,
+    "mm": 32.04,
+    "px_per_mm": 17.67
+   }
+  ],
+  "edges_px_top": {
+   "left": 327.5,
+   "top": 12.5,
+   "right": 885.0,
+   "bottom": 651.0
+  },
+  "edges_px_bottom": {
+   "left": 324.0,
+   "top": 10.0,
+   "right": 890.0,
+   "bottom": 660.0
+  }
+ },
+ "size": [
+  31.9,
+  36.6
+ ],
+ "outline": [
+  {
+   "x": 0.0,
+   "y": 0.0,
+   "r": 1.2
+  },
+  {
+   "x": 31.9,
+   "y": 0.0,
+   "r": 1.3
+  },
+  {
+   "x": 31.9,
+   "y": 36.1,
+   "r": 0.5
+  },
+  {
+   "x": 28.0,
+   "y": 36.1,
+   "r": 0.0
+  },
+  {
+   "x": 28.0,
+   "y": 36.6,
+   "r": 0.0
+  },
+  {
+   "x": 5.8,
+   "y": 36.6,
+   "r": 0.0
+  },
+  {
+   "x": 5.8,
+   "y": 36.1,
+   "r": 0.0
+  },
+  {
+   "x": 2.9,
+   "y": 36.1,
+   "r": 0.0
+  },
+  {
+   "x": 0.0,
+   "y": 32.65,
+   "r": 0.0
+  }
+ ],
+ "not_reproduced": [
+  "Break-off stub (bare FR4, about 0.4 mm proud) on the right edge, y = 20.7 to 23.5 mm: a panel tab remnant, not part of the functional outline",
+  "Small relief notches (about 0.6 mm) at the two steps of the bottom edge"
+ ],
+ "holes": [
+  {
+   "name": "H1",
+   "x": 27.7,
+   "y": 2.25,
+   "d": 2.1,
+   "photo_disagreement_mm": [
+    0.09,
+    -0.03
+   ],
+   "note": "round, screw (iFixit photo shows a screw here)"
+  },
+  {
+   "name": "H2",
+   "x": 2.35,
+   "y": 2.25,
+   "d": 2.1,
+   "photo_disagreement_mm": [
+    0.03,
+    0.02
+   ],
+   "note": "oval about 2.1 x 2.6 mm, long axis at 45 deg, running lower-left to upper-right in the top view (read from the bottom photo); locating boss. Half hidden by a finger in the top photo",
+   "slot": [
+    2.6,
+    2.1
+   ],
+   "slot_angle_deg": -45
+  },
+  {
+   "name": "H3",
+   "x": 2.3,
+   "y": 21.65,
+   "d": 2.0,
+   "photo_disagreement_mm": [
+    0.14,
+    0.33
+   ],
+   "note": "round, screw"
+  },
+  {
+   "name": "H4",
+   "x": 29.85,
+   "y": 31.05,
+   "d": 1.7,
+   "photo_disagreement_mm": [
+    0.31,
+    0.05
+   ],
+   "note": "round, smaller: boss or screw"
+  },
+  {
+   "name": "H5",
+   "x": 29.75,
+   "y": 34.4,
+   "d": 2.2,
+   "photo_disagreement_mm": [
+    0.31,
+    0.07
+   ],
+   "note": "round with a gold ring: plated in the original, probably a grounding screw. Under Kapton in the top photo"
+  }
+ ],
+ "stock_features": {
+  "J1_relay_header": {
+   "side": "top",
+   "body": {
+    "x0": 0.35,
+    "y0": 4.8,
+    "x1": 3.25,
+    "y1": 18.05
+   },
+   "pins": 14,
+   "lead_row": {
+    "x": 3.35,
+    "y_first": 6.3,
+    "y_last": 16.6
+   },
+   "note": "white side-entry wire-to-board header, plug enters from the left edge, leads point into the board. 14 leads at 13.77 px = 0.79 mm"
+  },
+  "J2_key_fpc": {
+   "side": "top",
+   "body": {
+    "x0": 9.1,
+    "y0": 1.0,
+    "x1": 16.05,
+    "y1": 5.05
+   },
+   "pins": 10,
+   "contact_row": {
+    "y": 4.85,
+    "x_first": 10.3,
+    "x_last": 14.8
+   },
+   "note": "flex enters from the top edge side, contacts on the inner side"
+  },
+  "J3_dmic_fpc": {
+   "side": "top",
+   "body": {
+    "x0": 0.8,
+    "y0": 25.5,
+    "x1": 4.85,
+    "y1": 31.95
+   },
+   "pins": 10,
+   "contact_row": {
+    "x": 4.7,
+    "y_first": 26.65,
+    "y_last": 31.2
+   },
+   "note": "flex enters from the left edge side, contacts on the inner side"
+  },
+  "J4_prox_ffc": {
+   "side": "bottom",
+   "centre": {
+    "x": 3.5,
+    "y": 31.65
+   },
+   "contact_row_centre": {
+    "x": 4.9,
+    "y": 30.5
+   },
+   "body_mm": [
+    4.7,
+    4.3
+   ],
+   "pins": 6,
+   "angle_deg": 52,
+   "note": "bottom side. Contact row runs parallel to the corner chamfer (about 52 deg from the X axis, the manual says 45), contacts on the inner side, cable leaves across the chamfer. Coordinates are in the top view (seen through the board)"
+  },
+  "solder_pad_row": {
+   "side": "top",
+   "pads": [
+    {
+     "x": 7.2,
+     "y": 34.45
+    },
+    {
+     "x": 9.35,
+     "y": 34.45
+    },
+    {
+     "x": 11.5,
+     "y": 34.45
+    },
+    {
+     "x": 13.65,
+     "y": 34.45
+    },
+    {
+     "x": 15.75,
+     "y": 34.45
+    },
+    {
+     "x": 17.9,
+     "y": 34.45
+    },
+    {
+     "x": 20.05,
+     "y": 34.45
+    },
+    {
+     "x": 22.2,
+     "y": 34.45
+    },
+    {
+     "x": 24.35,
+     "y": 34.45
+    },
+    {
+     "x": 26.45,
+     "y": 34.45
+    }
+   ],
+   "pitch": 2.15,
+   "pad_size_mm": [
+    1.2,
+    1.8
+   ],
+   "note": "10 wire pads, centres under solder blobs: +-0.3 mm"
+  },
+  "fb_mic_pads": {
+   "side": "top",
+   "pads": [
+    {
+     "x": 25.15,
+     "y": 30.5
+    },
+    {
+     "x": 27.35,
+     "y": 30.5
+    }
+   ]
+  },
+  "antenna_keepout": {
+   "x0": 24.75,
+   "y0": 13.65,
+   "x1": 32.05,
+   "y1": 22.75,
+   "note": "copper-free on every layer in the original; 1.6 x 0.8 mm chip antenna at its top-right corner plus a printed trace down the edge"
+  },
+  "rf_test_connector": {
+   "x": 23.4,
+   "y": 12.05,
+   "note": "not needed with a pre-certified module"
+  }
+ }
+}
