@@ -6,10 +6,13 @@ Re-runnable. It rewrites, and only rewrites:
   - the copper layer count (6), board thickness and stack-up table
   - the design-rule minimums and net classes in OpenHeadphone.kicad_pro
   - every board-level drawing (Edge.Cuts outline and holes, notes on
-    Cmts.User / Dwgs.User) from docs/layout/main-l-outline.json
+    Cmts.User / Dwgs.User) from docs/layout/main-l-outline.json and, for the
+    right-cup board, docs/layout/sub-r-outline.json
 Footprints, tracks and zones are left alone.
 
-Usage (KiCad's Python):  python scripts/layout/board_setup.py
+Usage (KiCad's Python):  python scripts/layout/board_setup.py [--drawings-only]
+--drawings-only redraws the outlines and notes and touches nothing else (not the
+project file, not the stack-up): use it while the project is open in KiCad.
 """
 import json
 import os
@@ -21,6 +24,7 @@ import pcbnew
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common as C
 from outline_from_photo import rounded_path
+from sub_r_outline_from_photo import path as sub_r_path
 
 THICKNESS = 0.8
 # Nominal 6-layer 0.8 mm build (1 oz outer, 0.5 oz inner, 3313 prepreg next to the
@@ -164,8 +168,11 @@ def patch_stackup(path):
         fh.write(txt)
 
 
+_ORG = C.ORIGIN      # page position of the board being drawn
+
+
 def mm(x, y):
-    return pcbnew.VECTOR2I_MM(C.ORIGIN[0] + x, C.ORIGIN[1] + y)
+    return pcbnew.VECTOR2I_MM(_ORG[0] + x, _ORG[1] + y)
 
 
 def add_line(board, layer, x0, y0, x1, y1, width=0.05):
@@ -211,10 +218,44 @@ def add_slot(board, layer, x, y, length, width, angle_deg):
     add_arc(board, layer, *p(-h, -r), *p(-h - r, 0), *p(-h, r))
 
 
+def draw_sub_r(board):
+    """SUB R outline, holes and notes, at C.SUB_R_ORIGIN. Returns a summary line."""
+    global _ORG
+    if not os.path.exists(C.SUB_R_OUTLINE_JSON):
+        return "SUB R: no outline file"
+    with open(C.SUB_R_OUTLINE_JSON, encoding="utf-8") as fh:
+        o = json.load(fh)
+    _ORG = C.SUB_R_ORIGIN
+    edge, cmts, dwgs = pcbnew.Edge_Cuts, pcbnew.Cmts_User, pcbnew.Dwgs_User
+    for seg in sub_r_path(o["outline"]):
+        if seg[0] == "line":
+            add_line(board, edge, *seg[1:])
+        else:
+            add_arc(board, edge, *seg[1:])
+    for h in o["holes"]:
+        add_circle(board, edge, h["x"], h["y"], h["d"])
+        add_circle(board, dwgs, h["x"], h["y"], h["d"] + 2 * HOLE_KEEPOUT, 0.1)
+        add_text(board, dwgs, h["x"], h["y"] - h["d"] / 2 - HOLE_KEEPOUT - 0.5, h["name"], 0.6,
+                 pcbnew.GR_TEXT_H_ALIGN_CENTER)
+    W, H = o["size"]
+    notes = [
+        "OpenHeadphone SUB R, drop-in for the Sony right-cup board. COMPONENT SIDE as in the photo.",
+        f"OUTLINE IS A PHOTO ESTIMATE FROM AN XM3 BOARD: {W} x {H} mm, +-{o['uncertainty_mm']['overall_size']} mm.",
+        "The scale is a guess (+-10 %). Do not order before a real XM4 board is measured.",
+        "The 45 SUB R footprints are not placed: they are parked in the grid below.",
+    ]
+    for i, line in enumerate(notes):
+        add_text(board, cmts, 0.0, H + 3.0 + i * 1.3, line, 0.8)
+    _ORG = C.ORIGIN
+    return f"SUB R outline {W} x {H} mm, {len(o['holes'])} holes"
+
+
 def main():
+    drawings_only = "--drawings-only" in sys.argv[1:]
     with open(C.OUTLINE_JSON, encoding="utf-8") as fh:
         o = json.load(fh)
-    patch_project()
+    if not drawings_only:
+        patch_project()
     board = pcbnew.LoadBoard(C.PCB)
     board.SetCopperLayerCount(6)
     kinds = {"signal": pcbnew.LT_SIGNAL, "power": pcbnew.LT_POWER, "mixed": pcbnew.LT_MIXED}
@@ -268,8 +309,12 @@ def main():
     for i, line in enumerate(notes):
         add_text(board, cmts, 0.0, H + 3.0 + i * 1.3, line, 0.8)
 
+    sub_r = draw_sub_r(board)
+
     pcbnew.SaveBoard(C.PCB, board)
-    patch_stackup(C.PCB)
+    if not drawings_only:
+        patch_stackup(C.PCB)
+    print(sub_r)
     print(f"outline {W} x {H} mm, {len(o['holes'])} holes, 6 layers, {THICKNESS} mm")
     C.quiet_exit(0)
 

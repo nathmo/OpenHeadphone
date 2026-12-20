@@ -14,7 +14,10 @@ Nothing here has been built or measured. Donor facts come from published teardow
 | D1 | Two boards are fine. Draw both in one project, with the cable as a symbol | One KiCad project, sheet 1 shows both boards and the cable (see D1) |
 | D2 | Full-Speed USB is plenty | Nothing. Closed |
 | D3 | Aux only when powered is acceptable | Nothing. Closed (the "why not bypass all the time" question is answered in D3) |
-| D7 | Drop touch | The right-cup microcontroller, its always-on regulator and the touch connector are gone |
+| D7 | Drop touch, then: keep the buttons as the fallback and try touch over I2C, with the Azoteq IQS550 | The right-cup microcontroller is gone. An IQS550 touch controller is drawn on a new sheet 9 (see D7) |
+| D4 | Keep the ADAU1787 | Nothing. What JLCPCB stocks instead is listed in D4 |
+| D8b | The board can be bigger | MAIN L is drawn 4 mm longer |
+| D9 | Add a big warning | Warning on sheet 1, at the top of the README and of this file |
 
 **The schematic is edited by hand from here.** It was first drawn by a Python generator. The generator is removed so that it cannot overwrite manual work; it is still in the history at commit `817c15a` (`scripts/schematic/`, `scripts/schgen/`). The KiCad files are now the source of truth. They have only been checked with `kicad-cli` (ERC, netlist, PDF), never opened in the KiCad window: do that first, and tell me if anything looks off. The layout scripts in `scripts/layout/` read the schematic through its netlist, so they keep working after manual edits.
 
@@ -22,8 +25,8 @@ Nothing here has been built or measured. Donor facts come from published teardow
 
 | # | Decision | Why you should care |
 |---|---|---|
-| D4 | ADAU1787 codec | Best documented, one chip for both ears. Not stocked at LCSC, needs a 6-layer board with via-in-pad, and needs one binary blob exported from ADI's closed tool |
-| D7 | No touch: two buttons control everything | Play, pause, volume and skip become multi-press gestures on the left cup, or stay on the phone |
+| D4 | ADAU1787 codec (kept) | Best documented, one chip for both ears. Not stocked at LCSC, needs a 6-layer board with via-in-pad, and needs one binary blob exported from ADI's closed tool |
+| D7 | Touch controller IQS550, buttons as fallback | The chip ships blank, JLCPCB had none in stock, and nobody knows yet whether Sony's panel is a grid it can read |
 | D8b | The left board is 4 mm longer than Sony's | Everything has a place, microSD included, at 76 % / 72 % full. The extra 4 mm is a guess from photos and must be checked in a real cup |
 | D9 | Every donor pinout is a guess | The schematic is complete, but the pin order on five connectors and eighteen solder pads is unverified |
 
@@ -49,7 +52,7 @@ Nothing here has been built or measured. Donor facts come from published teardow
 - **The cable is a symbol, W1.** It is marked "not on a board, not in the BOM": it documents the donor harness and is the only thing that joins the two boards.
 - **The two boards share no net.** SUB R's ground and system rail are named GND_R and VSYS_R. Electrically they are GND and VSYS, but only through the cable. With one shared name KiCad would ask for a copper connection between two separate boards forever.
 - **Each relay connector is drawn with both sides of its contacts**: board side towards the circuit, mating side towards W1. KiCad compares symbol pins by number and so reports these two symbols as "different from the library". Those two warnings are excluded in the project file, with a comment.
-- **One PCB file holds both boards.** Only MAIN L has an outline. The 45 SUB R footprints sit in a grid below it until the right-cup board can be measured. When both are routed, each board is exported on its own for ordering (JLCPCB charges extra for two designs in one file).
+- **One PCB file holds both boards.** MAIN L has an outline and a placement. SUB R has a provisional outline only (traced from an XM3 photo, scale guessed, see [layout notes](layout/main-l-layout.md#sub-r-outline)): its 64 footprints sit in a grid below until the right-cup board can be measured. When both are routed, each board is exported on its own for ordering (JLCPCB charges extra for two designs in one file).
 
 ## D2. Where the ESP32 lives, and what that does to USB
 
@@ -115,6 +118,19 @@ So a bypass needs something that disconnects the amplifier: a relay (two of them
 - **Openness.** Filter coefficients are plain numbers at documented addresses, so tuning can be done with open tools. The routing program inside the fast path ("which block feeds which") is only produced by ADI's free but closed SigmaStudio. Plan: export it once and ship it as a 64-word blob.
 - **Mic bias.** The codec provides at most 1.63 V of bias. The stock value is unknown. If Sony's capsules need more, the bias resistors change, not the board.
 
+**Kept on 2026-12-20, after looking at what JLCPCB stocks.** Nothing in stock does the same job:
+
+| Part at JLCPCB | Stock, price (20 Dec 2026) | Why not |
+|---|---|---|
+| ADAU1787 | 0 in stock | the chosen part: bought at DigiKey and sent in |
+| ADAU1772 (QFN-40) | 26 in stock, $12.34 | easy to solder, but an older, slower ANC path and two fewer mic inputs than the donor needs. Datasheet not re-read: check before relying on this |
+| ADAU1777 (WLCSP) | 73 in stock | same family as above, still a WLCSP: no gain |
+| ADAU1860 | 68 in stock, $12.92 | one ear per chip, no public register map |
+| Everest ES8389 (QFN-24) | 13,516 in stock, $0.87 | an ordinary audio codec: no low-latency filter path, so no ANC |
+| JieLi AC7006 | in stock, $0.46 | a Bluetooth chip with ANC inside, no public documentation: it would replace the ESP32, not the codec |
+
+No Chinese part with a documented low-latency ANC path was found in stock. If one turns up, the codec sits on its own sheet (5) and can be swapped without touching the rest.
+
 ## D5. Voice mics and level shifting
 
 - The three call mics are believed to be digital (PDM) at 1.8 V, on one flex. They go to the codec's digital mic inputs and reach the ESP32 over the same I2S link as everything else. No extra chip. **Assumed:** if they turn out to be analog, rev A has no input for them.
@@ -140,25 +156,43 @@ The donor's wear sensor is on its own 6-wire flex. Its part number is unknown, a
 
 Estimated battery life on the donor's 1100 mAh cell: 8 to 10 h with Bluetooth and ANC, 12 to 14 h for SD playback with the radio off. Estimates, not measurements. The stock XM4 does about 30 h: the S31 is a Wi-Fi-class chip and this is the price.
 
-## D7. No touch panel
+## D7. Touch: an I2C trackpad controller, buttons as the fallback
 
-**Decided (2026-12-20): touch is dropped.** The donor's touch panel flex stays unplugged.
+**Decided (2026-12-20, second pass): try touch with an Azoteq IQS550 on SUB R. The two left-cup buttons stay able to do everything.** An earlier pass the same day had dropped touch altogether.
 
-Sony reads the panel with a second microcontroller next to the battery, and rev A did the same until this review. Dropping it removes from SUB R:
+Sony reads the panel with a second microcontroller next to the battery. Rev A does not: the IQS550 scans the electrodes itself and reports taps and swipes over I2C. It sits on the bus that already carries the charger and the fuel gauge, and shares the wake wire, so **the 14 cable wires do not change**. It is drawn on sheet 9.
 
-- the ATSAMD21 microcontroller, so there is no second firmware and no programming pads,
-- its always-on 3.3 V regulator,
-- the 22-pin touch connector and its 22 series resistors.
+| | IQS550 (chosen) | Microchip ATMXT336UD | Microcontroller (Sony's way) |
+|---|---|---|---|
+| Lines | 15 transmit × 10 receive | more | any |
+| Price, stock at JLCPCB (20 Dec 2026) | $2.03, **0 in stock** | $6.45, 32 in stock | about $1 |
+| Firmware | Azoteq's image, loaded by the ESP32 over I2C | closed configuration tool | ours to write: a second firmware |
+| Package | QFN-48, 7 × 7 mm, 0.5 mm pitch | BGA | QFN |
 
-SUB R is now a charger, a fuel gauge, connectors and one transistor. That transistor pulls the wake wire for about a second when USB is plugged in, which starts the left board with no firmware running.
+**What is on sheet 9.**
 
-**What it costs.**
+- The controller with its five capacitors, and a 3.3 V regulator of its own (1 µA). SUB R only has the battery rail, 3.0 to 4.6 V, and the chip's limit is 3.6 V.
+- A 22-contact flex connector for the donor panel, drawn as 10 receive + 10 transmit + 2 ground. **This is a placeholder**: see below.
+- One transistor that turns each "data ready" edge from the controller into a 1 ms low pulse on the wake wire. A resistor (R852) disconnects it if polling is preferred.
+- Test pads on reset, programming and data-ready.
 
-- **Controls.** The XM4 has only two buttons, both on the left cup: power and CUSTOM. Play, pause, volume and skip were on the touch panel. They become multi-press and long-press gestures on those two buttons, or stay on the phone. That is firmware work, and it is worth deciding the gesture map early.
-- **Charge light.** The red LED by the USB port was driven by the microcontroller. It is now lit whenever USB power is present. Charging and full are shown by the two LEDs on the left cup.
-- **Charger and gauge alerts.** Their interrupt pins go to test pads. The ESP32 polls both chips over I2C about once a second instead.
+**What it costs, and what can go wrong.**
 
-**If touch is wanted back,** the 14 cable wires do not change: a touch controller would sit on the same I2C bus and share the wake wire. It would not need a microcontroller either. I2C trackpad controllers exist that scan an electrode grid and report taps and swipes by themselves (Azoteq's IQS5xx family is the one to check first: 15 × 10 lines on the largest part, from memory, not verified against a datasheet). The earlier "no dedicated IC" verdict only looked at 15- and 16-channel button chips. Choosing one needs the row and column split of Sony's 22-line panel, which has to be measured.
+- **The panel may not be usable.** Nobody has published the connector, the pinout or the electrode pattern of Sony's touch panel. The IQS550 needs a grid: one set of electrodes as rows, another as columns. If Sony's panel is something else (a few large pads, for example), the controller needs a new flex electrode, which is not designed. This is teardown item 8 in D9, and it decides whether touch works at all.
+- **The chip ships blank.** It holds a bootloader only. The ESP32 has to load Azoteq's IQS5xx-B000 image, with the panel settings exported from Azoteq's PC tool, through the chip's I2C bootloader at first boot. That is firmware to write, and the image is Azoteq's: whether it may be redistributed in this repository is not checked.
+- **Stock.** JLCPCB lists the part but had none on 20 December 2026: pre-order, or buy elsewhere and send it in.
+- **Standby drain.** The controller is always powered, because no cable wire is free for an enable. The firmware must put it in suspend before power-off: 1.4 µA with the regulator, against about 7 µA for the rest of SUB R. Left running by a firmware bug it draws 0.1 to 4 mA: at worst an empty battery in about two weeks.
+- **Board space.** 19 more parts on SUB R, the largest 7 × 7 mm. SUB R has no placement yet, so whether they fit is open.
+- **Bus noise.** The I2C wires share the headband cable with the right ear's audio. The controller is set to speak only when a gesture happens.
+
+**Without it.** If the block is not fitted, or the panel turns out unusable, nothing else changes: play, pause, volume and skip are multi-press and long-press gestures on the power and CUSTOM buttons. It is worth deciding that gesture map early either way.
+
+**Also changed when Sony's microcontroller went away** (first pass, still true):
+
+- **Charge light.** The red LED by the USB port is lit whenever USB power is present. Charging and full are shown by the two LEDs on the left cup.
+- **Charger and gauge alerts.** Their interrupt pins go to test pads. The ESP32 polls both chips over I2C about once a second.
+
+Datasheet facts above (supply range, line count, blank parts, currents, 0x74 address) were read from Azoteq's IQS5xx-B000 datasheet, revision 2.1.
 
 ## D8. microSD on MAIN L
 
@@ -170,7 +204,7 @@ What exists for MAIN L ([details](layout/main-l-layout.md)):
 
 - **Outline** traced from a flat teardown photo: 31.9 × 36.6 mm, five holes, good to about 1.1 mm. Top and bottom photos agree within 0.33 mm.
 - **Stack-up and rules**: 6 layers, 0.8 mm, through vias only, JLCPCB limits.
-- **All 244 MAIN L footprints imported** from the schematic, parity clean. (The 45 SUB R footprints are in the same file, set aside below the board.)
+- **All 244 MAIN L footprints imported** from the schematic, parity clean. (The 64 SUB R footprints are in the same file, set aside below the board.)
 - **A placement study**, parts on both sides, connectors and wire pads at the stock positions.
 
 **First verdict: the full parts list did not fit.** With every test pad and option, 57 footprints had no place: 41 test pads' worth of debug access, 20 not-fitted options and the BOOT switch were competing with the microSD socket.
@@ -211,11 +245,11 @@ The fabrication files in `exports/` (Gerbers, placement) come from this unrouted
 5. Wire pads: which pad is which driver, mic and shield wire, in board order.
 6. ANC mic bias voltage on the stock board while running.
 7. Board outlines, hole positions and the free height above and below both boards.
-8. Touch panel flex: number of lines and the row/column split (needed to choose an I2C touch controller, D7).
+8. Touch panel flex: connector type, number of contacts, which are rows, columns, ground or shield, and whether the electrodes form a row / column grid at all (J851 on sheet 9 is a placeholder, D7).
 
 | Item | Status |
 |---|---|
-| Board outlines | MAIN L estimated from a flat photo at about 17.5 px/mm: 32.3 × 36.6 mm, ±1.5 mm. SUB R only seen in perspective: not drawable yet |
+| Board outlines | MAIN L estimated from a flat photo at about 17.5 px/mm: 32.3 × 36.6 mm, ±1.5 mm. SUB R traced from one photo of an **XM3** board with a guessed scale: 63 × 37 mm, ±6.6 mm |
 | Relay cable connector | 14 pins at about 0.8 mm, looks like JST SUR. Brand not confirmed |
 | Button, call-mic, proximity, USB and thermistor flexes | Pin counts from photos or the manual. **Pinouts invented.** Each has a note on the schematic |
 | Solder pads (drivers, ANC mics, jack, NFC) | Count matches the manual. Order on the board unknown |
@@ -231,6 +265,6 @@ The README's feature list is updated to match what was accepted on 2026-12-20:
 
 - "USB 2.0 High-Speed: a 10 GB library in minutes" → Full-Speed (D2).
 - "3.5 mm aux: passive bypass when the battery is dead" → aux works when powered (D3).
-- "Touch panel" → no touch, two buttons (D7).
+- "Touch panel" → two buttons do everything; touch is an optional I2C controller on SUB R (D7).
 - "A board" → two boards (D1).
 - Battery is 1100 mAh, not 1000.

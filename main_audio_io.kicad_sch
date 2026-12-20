@@ -8,7 +8,7 @@
 		(title "Mics and headphone outputs")
 		(rev "A")
 		(company "OpenHeadphone")
-		(comment 1 "MAIN L (left ear cup) sheet 6 of 8")
+		(comment 1 "MAIN L (left ear cup) sheet 6 of 9")
 		(comment 2 "4 electret ANC mic inputs, headphone output networks, J3 voice-mic flex")
 	)
 	(lib_symbols

@@ -17,6 +17,10 @@ OUTLINE_JSON = os.path.join(ROOT, "docs", "layout", "main-l-outline.json")
 # outline bounding box, top view (module side up), X right, Y down.
 # ORIGIN is where that corner sits on the KiCad page.
 ORIGIN = (100.0, 100.0)
+# SUB R (right-cup board) has its own outline in the same PCB file, drawn to the
+# right of MAIN L. Same convention: mm from the top-left corner of its bounding box.
+SUB_R_OUTLINE_JSON = os.path.join(ROOT, "docs", "layout", "sub-r-outline.json")
+SUB_R_ORIGIN = (160.0, 100.0)
 
 
 def kicad_cli():

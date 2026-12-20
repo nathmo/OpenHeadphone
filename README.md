@@ -18,16 +18,16 @@
 > [!WARNING]
 > **Do not order boards before a real WH-1000XM4 has been opened and measured.** Every donor connector pinout, every wire-pad position and the board outline are assumptions taken from photos. A wrong pin order can put battery voltage on a signal line. The checklist is [D9 in docs/decisions.md](docs/decisions.md#d9-what-is-assumed-about-the-donor).
 
-The schematic of rev A is drawn: [PDF, 8 sheets](exports/OpenHeadphone_schematic.pdf). It is two boards in one KiCad project, because the XM4 is built that way ([why](docs/decisions.md)):
+The schematic of rev A is drawn: [PDF, 9 sheets](exports/OpenHeadphone_schematic.pdf). It is two boards in one KiCad project, because the XM4 is built that way ([why](docs/decisions.md)):
 
 | Board | Where | What is on it | Sheets |
 |---|---|---|---|
 | **MAIN L** | Left cup, 32 × 41 mm (4 mm longer than Sony's board) | ESP32-S31 module, ADAU1787 ANC codec, microSD, aux ADC, 3.3 V and 1.8 V rails, power latch | 2 to 7 |
-| **SUB R** | Right cup, next to the battery | Charger with power path, fuel gauge, USB-C flex, battery | 8 |
+| **SUB R** | Right cup, next to the battery | Charger with power path, fuel gauge, USB-C flex, battery, touch controller | 8 and 9 |
 
 Sheet 1 shows both boards and the 14-wire headband cable between them. The schematic passes KiCad's electrical rules check (two accepted exclusions, explained in the decisions document). Nothing has been built, and every donor connector pinout is still an assumption from photos.
 
-**Read [docs/decisions.md](docs/decisions.md) first.** It lists every trade-off made on the way. Three changed the original brief and are accepted: USB runs at Full-Speed, aux works only when the headphone is powered, and there is no touch panel. The left board is drawn 4 mm longer than Sony's so that everything fits; that extra length still has to be checked in a real ear cup.
+**Read [docs/decisions.md](docs/decisions.md) first.** It lists every trade-off made on the way. Three changed the original brief and are accepted: USB runs at Full-Speed, aux works only when the headphone is powered, and the two buttons are the main controls, with touch as an option whose panel wiring is still unknown. The left board is drawn 4 mm longer than Sony's so that everything fits; that extra length still has to be checked in a real ear cup.
 
 The MAIN L board has an outline traced from teardown photos and a placement study in which every part has a place, but it is **not routed** ([layout notes](docs/layout/main-l-layout.md)). The Gerber and placement files below come from that study: **do not order them.**
 
@@ -37,25 +37,25 @@ Price per set (MAIN L + SUB R, both assembled), in US dollars, from prices read 
 
 | Per set, when ordering | 2 | 10 | 100 | 1000 |
 |---|---|---|---|---|
-| Parts from JLCPCB's own library (about 50 lines) | 12.39 | 10.83 | 8.38 | 7.06 |
+| Parts from JLCPCB's own library (about 55 lines) | 14.69 | 13.03 | 10.48 | 9.16 |
 | ESP32-S31-WROOM-1 module (DigiKey, sent to JLCPCB) | 8.43 | 7.32 | 6.39 | 5.63 |
 | ADAU1787 ANC codec (DigiKey, sent to JLCPCB) | 29.43 | 23.75 | 21.31 | 21.31 |
 | Bare PCBs (6-layer MAIN L, 4-layer SUB R, ENIG) | 58.71 | 13.90 | 2.25 | 0.53 |
-| Assembly, one-off fees per order (setup, stencils, fixtures, loading 63 part types) | 130.70 | 26.14 | 3.11 | 0.56 |
-| Assembly, per board (solder joints, X-ray of the two BGA parts) | 4.31 | 4.31 | 2.01 | 1.53 |
+| Assembly, one-off fees per order (setup, stencils, fixtures, loading 69 part types) | 135.29 | 27.06 | 3.20 | 0.57 |
+| Assembly, per board (solder joints, X-ray of the two BGA parts) | 4.48 | 4.48 | 2.18 | 1.70 |
 | Handling of the two parts sent in | 5.00 | 1.00 | 0.55 | 0.54 |
-| **Total per set** | **about 249** | **about 87** | **about 44** | **about 37** |
-| Order total | about 498 | about 872 | about 4,400 | about 37,200 |
+| **Total per set** | **about 256** | **about 91** | **about 46** | **about 39** |
+| Order total | about 512 | about 905 | about 4,640 | about 39,400 |
 
 What the numbers are and are not:
 
 - **Not included:** shipping (roughly $20–40 by courier for a small order), import VAT and duties, the donor headphone.
 - **Fetched, not quoted.** Part prices come from JLCPCB's parts library and DigiKey, board prices from JLCPCB's online calculator, assembly fees from JLCPCB's published fee table. No real assembly quote exists yet: the board is not routed.
 - **Assembly is JLCPCB's "Standard" service**, not the cheaper "Economic" one. The 0.35 mm codec, the 0.4 mm charger, the 0.8 mm board thickness and two-sided assembly each force it. That is why the one-off fees are about $260 per order.
-- **The codec is a third of the cost at quantity.** It is not in JLCPCB's library and LCSC has none, so the price is DigiKey's ($21–29). LCSC lists it at $5–8 when it has stock, which would bring a set to about $22 at 1000.
+- **The codec is a third of the cost at quantity.** It is not in JLCPCB's library and LCSC has none, so the price is DigiKey's ($21–29). LCSC lists it at $5–8 when it has stock, which would bring a set to about $24 at 1000.
 - **The boards must be panelised** (JLCPCB's Standard service needs 70 × 70 mm or more). The board prices above are for loose boards; the panel price was not quoted.
 - **One connector limits a large order today:** the 14-pin relay connector (2 per set) has 19 pieces in JLCPCB's stock, enough for 9 sets. More needs a pre-order.
-- **No touch controller** is in these numbers.
+- **The touch controller is in these numbers** (about $2.30 of parts per set, $2.03 of it the Azoteq IQS550). JLCPCB lists it but had none in stock on the day: it needs a pre-order. Leaving the touch block off saves about $7 per set at 2 and about $2.50 at 100.
 
 ### 3D view
 
@@ -372,7 +372,7 @@ All-in-one chips (Qualcomm QCC5181, Bestechnic BES2700, Airoha AB1585, Realtek R
 | ANC codec | See candidates above | WLCSP → JLCPCB Standard assembly |
 | Mics | Reuse the XM4's FF/FB ANC mics and 3-mic voice array | Type (analog/PDM) TBD at teardown |
 | Drivers | Reuse the XM4's | Impedance/sensitivity TBD → amp sizing |
-| Touch panel | Not used in rev A: left unplugged | Controls are the two buttons on the left cup |
+| Touch panel | Optional in rev A: an Azoteq IQS550 I2C trackpad controller on SUB R | The panel's connector and electrode pattern are unknown until teardown. The two buttons on the left cup do everything without it |
 | microSD | Socket reachable behind the ear pad, or internal + USB/Wi-Fi access | SDIO 4-bit |
 | USB-C | Reuse the XM4's port. **Replacement daughterboard if its data lines aren't wired** | High-Speed USB needs D+/D− routed properly |
 | Charger | Single-cell Li-ion with **power path** + NTC | The system runs from USB while the battery charges, so every mode works plugged in. Linear, or well-filtered switching: ANC mics are sensitive to noise |

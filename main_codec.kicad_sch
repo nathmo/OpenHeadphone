@@ -8,7 +8,7 @@
 		(title "ANC codec")
 		(rev "A")
 		(company "OpenHeadphone")
-		(comment 1 "MAIN L (left ear cup) sheet 5 of 8")
+		(comment 1 "MAIN L (left ear cup) sheet 5 of 9")
 		(comment 2 "ADAU1787 core, 1.8 V LDO, I2S and I2C level shifters, DNP crystal option")
 	)
 	(lib_symbols

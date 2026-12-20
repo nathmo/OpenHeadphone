@@ -8,7 +8,7 @@
 		(title "Power, relay cable, buttons")
 		(rev "A")
 		(company "OpenHeadphone")
-		(comment 1 "MAIN L (left ear cup) sheet 2 of 8")
+		(comment 1 "MAIN L (left ear cup) sheet 2 of 9")
 		(comment 2 "Donor connector pinouts are ASSUMED: verify on a real unit")
 	)
 	(lib_symbols
