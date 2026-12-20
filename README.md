@@ -12,6 +12,9 @@
 
 ## The board so far
 
+> [!NOTE]
+> **This is the `devboard` branch.** Same circuit as the production branch (`rev-a-schematic`), with every test pad, every not-fitted option and the BOOT switch on the board. It is meant for a 100 × 100 mm bring-up board with four mounting holes, which is not laid out yet: the PCB file here still uses the headphone outline, so the debug parts have no place on it.
+
 > [!WARNING]
 > **Do not order boards before a real WH-1000XM4 has been opened and measured.** Every donor connector pinout, every wire-pad position and the board outline are assumptions taken from photos. A wrong pin order can put battery voltage on a signal line. The checklist is [D9 in docs/decisions.md](docs/decisions.md#d9-what-is-assumed-about-the-donor).
 
