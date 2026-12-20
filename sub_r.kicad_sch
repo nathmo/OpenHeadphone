@@ -8,7 +8,7 @@
 		(title "SUB R: battery, charger, USB")
 		(rev "A")
 		(company "OpenHeadphone")
-		(comment 1 "SUB R (right ear cup) sheet 8 of 8")
+		(comment 1 "SUB R (right ear cup) sheet 8 of 9")
 		(comment 2 "Battery, charger, fuel gauge, USB daughterboard, relay cable to MAIN L")
 	)
 	(lib_symbols
@@ -7489,7 +7489,7 @@
 		)
 		(uuid "00ac913d-31e8-5957-b579-71004bd164ac")
 	)
-	(text "- no touch panel: play / pause, volume and skip are multi-press"
+	(text "- touch controller on sheet 9; the two buttons of the left cup"
 		(exclude_from_sim no)
 		(at 228.6 273.685 0)
 		(effects
@@ -7500,7 +7500,7 @@
 		)
 		(uuid "a33b0004-3093-5050-9b44-e67c6ec78928")
 	)
-	(text "  gestures on the two buttons of the left cup"
+	(text "  stay the fallback for every control"
 		(exclude_from_sim no)
 		(at 228.6 275.844 0)
 		(effects
@@ -14137,6 +14137,126 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 320.04 157.48)
+			(xy 322.58 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "228e3318-62bb-50f6-8898-9dda5dc35ec2")
+	)
+	(wire
+		(pts
+			(xy 299.72 76.2)
+			(xy 299.72 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fb084c0-0fc1-5318-8304-d765713dfbaf")
+	)
+	(wire
+		(pts
+			(xy 302.26 83.82)
+			(xy 302.26 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2e50ad3-8246-5822-85a6-6ec169a66b23")
+	)
+	(sheet
+		(at 297.18 154.94)
+		(size 22.86 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "58983396-fbb7-53d8-9272-2ae3fffc02c0")
+		(property "Sheetname" "SUB R touch"
+			(at 297.18 154.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sub_r_touch.kicad_sch"
+			(at 297.18 168.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 299.72 154.94 90)
+			(uuid "c203e965-0952-5399-a6db-e30bc9249a35")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL" input
+			(at 302.26 154.94 90)
+			(uuid "52e2b1ca-51ac-59b4-bfdd-29ea61a33553")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SUB_INT_N" output
+			(at 320.04 157.48 0)
+			(uuid "d541850c-9b66-5f4e-be9f-3e6b06c6bf2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423"
+					(page "9")
+				)
+			)
+		)
+	)
+	(junction
+		(at 299.72 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28c8ef01-d293-4070-9104-b8f845c486c0")
+	)
+	(junction
+		(at 302.26 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5f7a068-8700-4d96-927b-1a7875376f40")
 	)
 	(embedded_fonts no)
 )

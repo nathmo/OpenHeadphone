@@ -8,7 +8,7 @@
 		(title "microSD")
 		(rev "A")
 		(company "OpenHeadphone")
-		(comment 1 "MAIN L (left ear cup) sheet 4 of 8")
+		(comment 1 "MAIN L (left ear cup) sheet 4 of 9")
 	)
 	(lib_symbols
 		(symbol "Connector:Micro_SD_Card_Det_Hirose_DM3AT"

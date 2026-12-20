@@ -1,0 +1,7337 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6c97a771-7ad9-5f6f-8925-87a37e89d070")
+	(paper "A3")
+	(title_block
+		(title "SUB R: touch controller")
+		(rev "A")
+		(company "OpenHeadphone")
+		(comment 1 "SUB R (right ear cup) sheet 9 of 9")
+		(comment 2 "Touch panel controller (Azoteq IQS550) and its 3.3 V supply")
+	)
+	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Regulator_Linear:XC6206PxxxMR"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -3.81 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "XC6206PxxxMR"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
+				(at 0 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.torexsemi.com/file/xc6206/XC6206.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Positive 60-250mA Low Dropout Regulator, Fixed Output, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Torex LDO Voltage Regulator Fixed Positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23?3*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "XC6206PxxxMR_0_1"
+				(rectangle
+					(start -5.08 1.905)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "XC6206PxxxMR_1_1"
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:2N7002"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "2N7002"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "N-Channel Switching MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "2N7002_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905)
+						(xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0)
+						(xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508)
+						(xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27)
+						(xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778)
+						(xy 3.302 -1.778)
+						(xy 3.302 1.778)
+						(xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0)
+						(xy 2.032 0.381)
+						(xy 2.032 -0.381)
+						(xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54)
+						(xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54)
+						(xy 2.54 0)
+						(xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381)
+						(xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381)
+						(xy 2.921 -0.254)
+						(xy 3.683 -0.254)
+						(xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "2N7002_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "openheadphone_jlc:GND_R"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND_R"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_R_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_R_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "openheadphone_jlc:IQS550"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -17.78 52.07 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "IQS550"
+				(at -17.78 54.61 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.azoteq.com/images/stories/pdf/iqs5xx-b000_trackpad_datasheet.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Azoteq IQS550 projected-capacitive trackpad controller, 15 Tx x 10 Rx, I2C 0x74, 1.65-3.6 V, QFN-48 7x7 mm. Ships with a bootloader only: the IQS5xx-B000 firmware is loaded over I2C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "touch trackpad capacitive I2C Azoteq ProxSense"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "QFN*48*7x7mm*P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "IQS550_0_1"
+				(rectangle
+					(start -17.78 50.8)
+					(end 17.78 -50.8)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "IQS550_1_1"
+				(pin power_in line
+					(at -20.32 45.72 0)
+					(length 2.54)
+					(name "VDDHI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -20.32 40.64 0)
+					(length 2.54)
+					(name "VDDIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at -20.32 22.86 0)
+					(length 2.54)
+					(name "VREG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 7.62 0)
+					(length 2.54)
+					(name "~{NRST}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 0 0)
+					(length 2.54)
+					(name "PGM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -20.32 -10.16 0)
+					(length 2.54)
+					(name "RDY"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -20.32 -25.4 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 -27.94 0)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 -35.56 0)
+					(length 2.54)
+					(name "SW_IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -20.32 -43.18 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -20.32 -45.72 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 -53.34 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -53.34 90)
+					(length 2.54)
+					(name "VSSIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 -53.34 90)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 45.72 180)
+					(length 2.54)
+					(name "Rx0A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 43.18 180)
+					(length 2.54)
+					(name "Rx1A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 40.64 180)
+					(length 2.54)
+					(name "Rx2A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 38.1 180)
+					(length 2.54)
+					(name "Rx3A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 35.56 180)
+					(length 2.54)
+					(name "Rx4A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 33.02 180)
+					(length 2.54)
+					(name "Rx5A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 30.48 180)
+					(length 2.54)
+					(name "Rx6A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 27.94 180)
+					(length 2.54)
+					(name "Rx7A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 25.4 180)
+					(length 2.54)
+					(name "Rx8A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 22.86 180)
+					(length 2.54)
+					(name "Rx9A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 17.78 180)
+					(length 2.54)
+					(name "Tx0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 15.24 180)
+					(length 2.54)
+					(name "Tx1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 12.7 180)
+					(length 2.54)
+					(name "Tx2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 10.16 180)
+					(length 2.54)
+					(name "Tx3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 7.62 180)
+					(length 2.54)
+					(name "Tx4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 5.08 180)
+					(length 2.54)
+					(name "Tx5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 2.54 180)
+					(length 2.54)
+					(name "Tx6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 0 180)
+					(length 2.54)
+					(name "Tx7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -2.54 180)
+					(length 2.54)
+					(name "Tx8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -5.08 180)
+					(length 2.54)
+					(name "Tx9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -10.16 180)
+					(length 2.54)
+					(name "Tx10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -12.7 180)
+					(length 2.54)
+					(name "Tx11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -15.24 180)
+					(length 2.54)
+					(name "Tx12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -17.78 180)
+					(length 2.54)
+					(name "Tx13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -20.32 180)
+					(length 2.54)
+					(name "Tx14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -25.4 180)
+					(length 2.54)
+					(name "Rx0B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -27.94 180)
+					(length 2.54)
+					(name "Rx1B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -30.48 180)
+					(length 2.54)
+					(name "Rx2B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -33.02 180)
+					(length 2.54)
+					(name "Rx3B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -35.56 180)
+					(length 2.54)
+					(name "Rx4B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -38.1 180)
+					(length 2.54)
+					(name "Rx5B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -40.64 180)
+					(length 2.54)
+					(name "Rx6B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -43.18 180)
+					(length 2.54)
+					(name "Rx7B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -45.72 180)
+					(length 2.54)
+					(name "Rx8B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -48.26 180)
+					(length 2.54)
+					(name "Rx9B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "openheadphone_jlc:VSYS_R"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VSYS_R"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name VSYS_R (system rail on the SUB R board, at the charger output; reaches MAIN L's VSYS through relay cable wires 1-2, 3.0-4.6 V, always live)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VSYS_R_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VSYS_R_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "openheadphone_jlc:XM4_TOUCH_FFC_22"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -5.08 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "XM4_TOUCH_FFC_22"
+				(at -5.08 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "openheadphone_jlc:JUSHUO_AFC01-S22FCA-00_1x22-1MP_P0.50mm_Horizontal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Sony WH-1000XM4 touch panel flat cable (right cup), 22 core 0.5 mm. Pin functions and electrode pattern ASSUMED, verify on a real unit"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*_1x22-1MP*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "XM4_TOUCH_FFC_22_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 7.62 -66.04)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "XM4_TOUCH_FFC_22_1_1"
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -5.08 180)
+					(length 2.54)
+					(name "RX0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -7.62 180)
+					(length 2.54)
+					(name "RX1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -10.16 180)
+					(length 2.54)
+					(name "RX2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -12.7 180)
+					(length 2.54)
+					(name "RX3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -15.24 180)
+					(length 2.54)
+					(name "RX4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -17.78 180)
+					(length 2.54)
+					(name "RX5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -20.32 180)
+					(length 2.54)
+					(name "RX6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -22.86 180)
+					(length 2.54)
+					(name "RX7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -25.4 180)
+					(length 2.54)
+					(name "RX8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -27.94 180)
+					(length 2.54)
+					(name "RX9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -33.02 180)
+					(length 2.54)
+					(name "TX0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -35.56 180)
+					(length 2.54)
+					(name "TX1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -38.1 180)
+					(length 2.54)
+					(name "TX2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -40.64 180)
+					(length 2.54)
+					(name "TX3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -43.18 180)
+					(length 2.54)
+					(name "TX4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -45.72 180)
+					(length 2.54)
+					(name "TX5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -48.26 180)
+					(length 2.54)
+					(name "TX6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -50.8 180)
+					(length 2.54)
+					(name "TX7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -53.34 180)
+					(length 2.54)
+					(name "TX8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -55.88 180)
+					(length 2.54)
+					(name "TX9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -60.96 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -68.58 90)
+					(length 2.54)
+					(name "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 97.79 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "921e2172-93f3-51a4-aefc-dbb82e5c6f29")
+	)
+	(junction
+		(at 125.73 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1579e1e5-3465-5f04-b55b-595447a58982")
+	)
+	(junction
+		(at 165.1 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f8e9150-1a3e-5140-927a-4f5666c06a2c")
+	)
+	(junction
+		(at 177.8 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd5bb892-0ab2-54fa-a650-2f405bffac06")
+	)
+	(junction
+		(at 177.8 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8059e67b-56a9-56bc-84b3-5a63818e1b0d")
+	)
+	(junction
+		(at 180.34 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7a04e00-1283-588d-bdfe-2dcb60dc1f4d")
+	)
+	(junction
+		(at 190.5 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10b4f842-b9e4-5f54-9145-a9e27b27b430")
+	)
+	(junction
+		(at 190.5 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2bc716cb-f5d2-50ae-bea4-2a42a2ed66ac")
+	)
+	(junction
+		(at 203.2 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8af734d0-d302-5287-a9c7-c49d1e8932ec")
+	)
+	(junction
+		(at 203.2 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "70e59dab-bce7-50c5-99cf-a97311321616")
+	)
+	(junction
+		(at 223.52 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da865a5f-8ded-51f1-a0c3-bf6d35875724")
+	)
+	(junction
+		(at 228.6 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f90cc4c4-4688-5cbe-b19b-3ef2342d54cb")
+	)
+	(no_connect
+		(at 208.28 154.94)
+		(uuid "eaac6295-510e-58dd-9139-72d1bb337e83")
+	)
+	(no_connect
+		(at 208.28 157.48)
+		(uuid "87504c54-859d-51c5-b95c-d04489c163be")
+	)
+	(no_connect
+		(at 248.92 121.92)
+		(uuid "e882a5f3-675b-5997-b712-71e7101158aa")
+	)
+	(no_connect
+		(at 248.92 124.46)
+		(uuid "6ad36051-d796-503b-937e-d7060dc7556f")
+	)
+	(no_connect
+		(at 248.92 127)
+		(uuid "2cb6a69d-5532-59d7-8a7a-20a27cfacb2b")
+	)
+	(no_connect
+		(at 248.92 129.54)
+		(uuid "a1875c06-dcc1-5d96-9168-7f1450e066c3")
+	)
+	(no_connect
+		(at 248.92 132.08)
+		(uuid "8b1a1d3d-ce02-5ec8-8d82-4c207756fa25")
+	)
+	(no_connect
+		(at 248.92 137.16)
+		(uuid "32adcd55-8ef6-5e8e-a4a7-8fb11c8f654e")
+	)
+	(no_connect
+		(at 248.92 139.7)
+		(uuid "fbc38ab0-d0e8-51e6-af14-525c6a22e3bf")
+	)
+	(no_connect
+		(at 248.92 142.24)
+		(uuid "e0f85cda-5ab8-5214-8e3f-70d20b42bab5")
+	)
+	(no_connect
+		(at 248.92 144.78)
+		(uuid "b17b278b-c583-5b85-9269-1b9a80b51cf7")
+	)
+	(no_connect
+		(at 248.92 147.32)
+		(uuid "8c95cb24-b47d-5b4a-9dc6-19080fd323e6")
+	)
+	(no_connect
+		(at 248.92 149.86)
+		(uuid "ef95e006-e01a-5345-bf5d-d2f1b3106396")
+	)
+	(no_connect
+		(at 248.92 152.4)
+		(uuid "40b704cf-2158-5553-b6df-0af1d436b420")
+	)
+	(no_connect
+		(at 248.92 154.94)
+		(uuid "8c292737-54c3-5da7-8cbb-a6693157a068")
+	)
+	(no_connect
+		(at 248.92 157.48)
+		(uuid "79dbb7a9-5c18-59d4-8532-c9724a65c5d0")
+	)
+	(no_connect
+		(at 248.92 160.02)
+		(uuid "79411089-8961-5483-94a2-b82c5bdc5a20")
+	)
+	(wire
+		(pts
+			(xy 292.1 60.96)
+			(xy 299.72 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6efd8bcb-3f5a-5ed6-b7b7-769fac436978")
+	)
+	(wire
+		(pts
+			(xy 91.44 66.04)
+			(xy 97.79 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37ee5504-84e3-57e7-b455-af2ffd8f67d8")
+	)
+	(wire
+		(pts
+			(xy 97.79 66.04)
+			(xy 104.14 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1879cf40-64a1-5615-a64b-e1f7652cebde")
+	)
+	(wire
+		(pts
+			(xy 119.38 66.04)
+			(xy 125.73 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bdda4a2-f749-5a34-a983-7f9a3a8d51fb")
+	)
+	(wire
+		(pts
+			(xy 125.73 66.04)
+			(xy 165.1 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ea5a981-1d01-56a2-8ac9-8a5b5cf89b42")
+	)
+	(wire
+		(pts
+			(xy 165.1 66.04)
+			(xy 177.8 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cee35910-976d-59e3-b800-45d010b6ab4f")
+	)
+	(wire
+		(pts
+			(xy 177.8 66.04)
+			(xy 190.5 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca88b093-492f-5177-94a0-2174ea878c24")
+	)
+	(wire
+		(pts
+			(xy 190.5 66.04)
+			(xy 203.2 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bfdba38-0ea4-5504-959c-0a3304ff71e2")
+	)
+	(wire
+		(pts
+			(xy 203.2 66.04)
+			(xy 208.28 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecd89ab0-b403-5b25-8bcb-d0c29f564838")
+	)
+	(wire
+		(pts
+			(xy 248.92 66.04)
+			(xy 299.72 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "924b58c3-5880-5073-a212-c864f8140eba")
+	)
+	(wire
+		(pts
+			(xy 248.92 68.58)
+			(xy 299.72 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c64dd681-f2c1-5998-9120-f38a136679c7")
+	)
+	(wire
+		(pts
+			(xy 203.2 71.12)
+			(xy 208.28 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46d13eec-2016-5bef-823e-46d50a2c3206")
+	)
+	(wire
+		(pts
+			(xy 248.92 71.12)
+			(xy 299.72 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d029d7a-13e5-5979-91a4-eb03689b9bb5")
+	)
+	(wire
+		(pts
+			(xy 248.92 73.66)
+			(xy 299.72 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "555e6f02-2fff-5911-bb0a-5938c4e87778")
+	)
+	(wire
+		(pts
+			(xy 248.92 76.2)
+			(xy 299.72 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49d5d876-f938-523e-bf01-f3abfd778faa")
+	)
+	(wire
+		(pts
+			(xy 248.92 78.74)
+			(xy 299.72 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f243b944-bcb4-56ff-b0c1-e43db85908c5")
+	)
+	(wire
+		(pts
+			(xy 248.92 81.28)
+			(xy 299.72 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01c7a82f-b00f-58d3-a83a-60d89ddac241")
+	)
+	(wire
+		(pts
+			(xy 248.92 83.82)
+			(xy 299.72 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0931a511-25c4-53d6-a79b-85605fdec045")
+	)
+	(wire
+		(pts
+			(xy 248.92 86.36)
+			(xy 299.72 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "432e1694-aceb-5ec4-aeaa-894ca693bbd4")
+	)
+	(wire
+		(pts
+			(xy 177.8 88.9)
+			(xy 190.5 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51818d85-f273-5a32-a4aa-426bdea2f51c")
+	)
+	(wire
+		(pts
+			(xy 190.5 88.9)
+			(xy 208.28 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "559480b6-8ed7-5b62-85f4-9c753e4e669c")
+	)
+	(wire
+		(pts
+			(xy 248.92 88.9)
+			(xy 299.72 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "900cac95-f17d-5a7a-9b2e-08e52065c1fd")
+	)
+	(wire
+		(pts
+			(xy 248.92 93.98)
+			(xy 299.72 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d1f88ed-feac-5619-879f-28b51abebb47")
+	)
+	(wire
+		(pts
+			(xy 248.92 96.52)
+			(xy 299.72 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9170568d-d231-5de1-80b3-f064c3a540c3")
+	)
+	(wire
+		(pts
+			(xy 248.92 99.06)
+			(xy 299.72 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b749a3a-3c23-58e3-8449-249307287d08")
+	)
+	(wire
+		(pts
+			(xy 248.92 101.6)
+			(xy 299.72 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bee86b18-314a-5301-9d72-49da2b5ebc5d")
+	)
+	(wire
+		(pts
+			(xy 167.64 104.14)
+			(xy 180.34 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66591847-826f-5def-ab69-851094e4339e")
+	)
+	(wire
+		(pts
+			(xy 180.34 104.14)
+			(xy 208.28 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5181d069-6ebc-5e82-94c8-869534b88d9e")
+	)
+	(wire
+		(pts
+			(xy 248.92 104.14)
+			(xy 299.72 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9589f880-6c16-5ff6-9efb-330d63b90bbe")
+	)
+	(wire
+		(pts
+			(xy 248.92 106.68)
+			(xy 299.72 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39e7d23f-d778-56b2-875f-7f48e940e1d0")
+	)
+	(wire
+		(pts
+			(xy 248.92 109.22)
+			(xy 299.72 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1363d97f-04fe-5d21-9a1a-1d1ecaca1404")
+	)
+	(wire
+		(pts
+			(xy 203.2 111.76)
+			(xy 208.28 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59851aa7-9348-5029-a1ae-39bc9ca23639")
+	)
+	(wire
+		(pts
+			(xy 248.92 111.76)
+			(xy 299.72 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84b19997-8e8f-5d0c-8d4c-5cc827684cb8")
+	)
+	(wire
+		(pts
+			(xy 91.44 114.3)
+			(xy 147.32 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93658a4c-8dc5-5cd5-8d8f-2979bb9aaf27")
+	)
+	(wire
+		(pts
+			(xy 154.94 114.3)
+			(xy 157.48 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68aba3ee-80e4-50d4-af9f-7bce752e14f2")
+	)
+	(wire
+		(pts
+			(xy 248.92 114.3)
+			(xy 299.72 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d24ab655-6c4d-5481-9a50-584ef34d7f4f")
+	)
+	(wire
+		(pts
+			(xy 248.92 116.84)
+			(xy 299.72 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f4499f8-ffb3-52ed-a8ac-b7d21160b96e")
+	)
+	(wire
+		(pts
+			(xy 165.1 121.92)
+			(xy 177.8 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "170dcfa5-4879-5314-82d9-95dd1d9c8673")
+	)
+	(wire
+		(pts
+			(xy 177.8 121.92)
+			(xy 190.5 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31f551fc-aefe-5440-be0d-799d045cb424")
+	)
+	(wire
+		(pts
+			(xy 198.12 121.92)
+			(xy 203.2 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80860a5a-a7c0-5a38-8921-41fc3708a3f7")
+	)
+	(wire
+		(pts
+			(xy 203.2 121.92)
+			(xy 208.28 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6220ad0-dce4-5bfb-b8f5-0ed4841a61c6")
+	)
+	(wire
+		(pts
+			(xy 292.1 121.92)
+			(xy 299.72 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef350c48-8f19-57aa-905c-eb33f0b37c3c")
+	)
+	(wire
+		(pts
+			(xy 91.44 137.16)
+			(xy 208.28 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33ea0096-17ee-5a72-a834-1a7a7f3a827b")
+	)
+	(wire
+		(pts
+			(xy 91.44 139.7)
+			(xy 208.28 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a94bc79c-293a-5ac9-ba04-d09be19a0ab3")
+	)
+	(wire
+		(pts
+			(xy 200.66 147.32)
+			(xy 208.28 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20282256-fcea-5207-869e-d984195ddcc9")
+	)
+	(wire
+		(pts
+			(xy 223.52 167.64)
+			(xy 228.6 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e1b0579-2013-5c5d-9707-2f80c35db1da")
+	)
+	(wire
+		(pts
+			(xy 228.6 167.64)
+			(xy 233.68 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9f4af54-04bf-5332-ae61-81ab541a76ad")
+	)
+	(wire
+		(pts
+			(xy 111.76 73.66)
+			(xy 111.76 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec3dbdc9-615e-5155-8981-9f7076488b5f")
+	)
+	(wire
+		(pts
+			(xy 157.48 114.3)
+			(xy 157.48 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab272bf2-b2fe-52f8-ad36-91edbabaabff")
+	)
+	(wire
+		(pts
+			(xy 157.48 127)
+			(xy 157.48 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bacaa4c9-2182-5553-944e-7587068e5f05")
+	)
+	(wire
+		(pts
+			(xy 203.2 66.04)
+			(xy 203.2 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dabcf42a-bbdb-5b84-a1a8-5d82d19affe1")
+	)
+	(wire
+		(pts
+			(xy 203.2 121.92)
+			(xy 203.2 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b17cae64-0e27-55fb-a0f0-62ba89fd102f")
+	)
+	(wire
+		(pts
+			(xy 223.52 165.1)
+			(xy 223.52 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca722e29-e40b-557a-b78a-8b76b764211c")
+	)
+	(wire
+		(pts
+			(xy 223.52 167.64)
+			(xy 223.52 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9384c667-9b10-58e3-92f0-0d1c0a0ebb33")
+	)
+	(wire
+		(pts
+			(xy 228.6 165.1)
+			(xy 228.6 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02a971de-5624-5fea-bb61-2add4156b6aa")
+	)
+	(wire
+		(pts
+			(xy 233.68 165.1)
+			(xy 233.68 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82b635ab-0cc0-538b-9453-26328df2c974")
+	)
+	(wire
+		(pts
+			(xy 309.88 129.54)
+			(xy 309.88 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb1784e8-1a41-5568-a1be-0612c4d731cb")
+	)
+	(rectangle
+		(start 137.16 40.64)
+		(end 322.58 182.88)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a36104ef-dd4a-5823-b51b-d1d846c34d41")
+	)
+	(rectangle
+		(start 83.82 40.64)
+		(end 132.08 93.98)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d0f0cda2-9c07-5450-85d9-6a9fd331b982")
+	)
+	(text "U852: IQS550 touch controller (I2C 0x74) and J851: donor touch panel"
+		(exclude_from_sim no)
+		(at 138.43 43.91 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "5e1a29b6-e3db-5556-bebd-66eb813f8ce7")
+	)
+	(text "VREG 1.55 V"
+		(exclude_from_sim no)
+		(at 163.83 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9bb73c1e-bf81-5589-8f01-dfb2270e8e90")
+	)
+	(text "U851: touch 3.3 V LDO"
+		(exclude_from_sim no)
+		(at 85.09 43.91 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "5dd8f154-3c7e-54a8-8478-6908042a1a8e")
+	)
+	(text "VDD_TOUCH 3.3 V"
+		(exclude_from_sim no)
+		(at 139.7 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed9d358a-3cd2-5764-b758-fd30ff22b4b0")
+	)
+	(text "Always powered from VSYS_R (no spare cable"
+		(exclude_from_sim no)
+		(at 83.82 104.14 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "700a57f4-d6f2-5f56-889d-45d141782770")
+	)
+	(text "wire for an enable). Firmware puts the IQS550"
+		(exclude_from_sim no)
+		(at 83.82 106.01 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "bfa2ffc7-b9a6-512e-b2a8-b4ed3428d488")
+	)
+	(text "in suspend before power-off: LDO 1 uA +"
+		(exclude_from_sim no)
+		(at 83.82 107.88 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8a4fbda-b648-574e-a17d-0d33b3e9010a")
+	)
+	(text "controller 0.4 uA. Left running it draws"
+		(exclude_from_sim no)
+		(at 83.82 109.75 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "eff30f89-aab6-5b92-ac5f-84a6de619b72")
+	)
+	(text "0.1 to 4 mA."
+		(exclude_from_sim no)
+		(at 83.82 111.62 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8ea187d-1e36-50ac-9fe5-034bde4f365b")
+	)
+	(text "RDY is active high, push-pull. C857 / R851 turn each"
+		(exclude_from_sim no)
+		(at 83.82 125.73 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec1c8233-415b-5dd1-b22e-8d5934d4f2dc")
+	)
+	(text "rising edge into a 1 ms low pulse on SUB_INT_N"
+		(exclude_from_sim no)
+		(at 83.82 127.6 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8bcf11c7-bcc0-583c-8b93-d19b7be9ee38")
+	)
+	(text "(open drain, shared with the USB-plug wake), so a"
+		(exclude_from_sim no)
+		(at 83.82 129.47 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "94433fb3-d25c-55b5-92fd-acf886bf1bdf")
+	)
+	(text "controller stuck with RDY high cannot hold the"
+		(exclude_from_sim no)
+		(at 83.82 131.34 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "898c424e-8c27-5d90-87d5-66b815383a55")
+	)
+	(text "headphone awake. Remove R852 to poll instead."
+		(exclude_from_sim no)
+		(at 83.82 133.21 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1662061b-6003-5f5a-81d6-825bd90e552f")
+	)
+	(text "No pull-ups here: SDA / SCL use the ones on"
+		(exclude_from_sim no)
+		(at 83.82 152.4 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4cc5eaaf-f02a-5288-80ab-f95bc848e22d")
+	)
+	(text "MAIN L (2.2k to +3V3). Levels are referenced to"
+		(exclude_from_sim no)
+		(at 83.82 154.27 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3481236-2e7a-5db3-b70d-4b0f9edfa1ab")
+	)
+	(text "VDDHI = 3.3 V."
+		(exclude_from_sim no)
+		(at 83.82 156.14 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3e22aca-3914-588a-93a2-a288a9f318dc")
+	)
+	(text "Touch panel: ASSUMED"
+		(exclude_from_sim no)
+		(at 330.2 45.72 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "d11a0927-77c6-54f1-bd66-b047f7172c52")
+	)
+	(text "The donor panel's connector, pinout and"
+		(exclude_from_sim no)
+		(at 330.2 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db175606-9956-50c8-9465-8b07952ba593")
+	)
+	(text "electrode pattern have never been measured."
+		(exclude_from_sim no)
+		(at 330.2 52.959 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fbca6b13-382a-5ade-b80a-60327d41494e")
+	)
+	(text "J851 is drawn as 10 Rx + 10 Tx + 2 GND on a"
+		(exclude_from_sim no)
+		(at 330.2 55.118 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b0ab62ce-5218-505e-a8a8-f7381f72093f")
+	)
+	(text "22-core 0.5 mm flex. Before layout:"
+		(exclude_from_sim no)
+		(at 330.2 57.277 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "46de5a43-2364-58eb-a118-e88ae211ec65")
+	)
+	(text "- count the contacts and the pitch"
+		(exclude_from_sim no)
+		(at 330.2 59.436 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "06920e98-d023-5db6-96a6-595c1b916d65")
+	)
+	(text "- trace which contacts are rows, columns,"
+		(exclude_from_sim no)
+		(at 330.2 61.595 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9aa3697e-a7d6-5f27-9efb-89caff3790d2")
+	)
+	(text "  ground or shield (continuity + microscope)"
+		(exclude_from_sim no)
+		(at 330.2 63.754 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "433ff3a3-bacb-515a-a628-25e85462c5f5")
+	)
+	(text "- if the panel is not a row / column grid, a"
+		(exclude_from_sim no)
+		(at 330.2 65.913 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7616a8e0-49c6-58ff-ad17-f0c31fd10862")
+	)
+	(text "  new flex electrode is needed (not designed)"
+		(exclude_from_sim no)
+		(at 330.2 68.072 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df87ae44-3516-57d5-83a9-e15dc8bd7b81")
+	)
+	(text "Rx and Tx pins are not interchangeable: Rx0-9"
+		(exclude_from_sim no)
+		(at 330.2 70.231 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4070e11b-85ea-560c-a2f8-f659d313b766")
+	)
+	(text "must be one axis, Tx0-14 the other. Each line"
+		(exclude_from_sim no)
+		(at 330.2 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0cf81f23-4789-5241-93b6-7370c4ca69a4")
+	)
+	(text "below 60 pF to ground. Pins never above"
+		(exclude_from_sim no)
+		(at 330.2 74.549 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3c49dac-2481-5747-9a57-2fdd0b3641c0")
+	)
+	(text "1.55 V: no ESD clamps to 3.3 V."
+		(exclude_from_sim no)
+		(at 330.2 76.708 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd237367-15fe-5927-8e3c-988b9fc4a922")
+	)
+	(text "Unused Tx10-14 and all RxnB pins stay open."
+		(exclude_from_sim no)
+		(at 330.2 78.867 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4172a3ed-f767-587e-93f2-3f7551a7dcfe")
+	)
+	(text "Firmware"
+		(exclude_from_sim no)
+		(at 330.2 88.9 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "1600bd29-5616-5a20-bb9d-f61f8d2f3ea8")
+	)
+	(text "- The IQS550 ships BLANK (bootloader only)."
+		(exclude_from_sim no)
+		(at 330.2 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b014f59-f68e-5de3-beea-4c96f47807da")
+	)
+	(text "  The ESP32 loads Azoteq's IQS5xx-B000 image"
+		(exclude_from_sim no)
+		(at 330.2 96.139 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9fc463b9-f45e-564a-a967-74c35830fc4c")
+	)
+	(text "  plus the panel settings through the I2C"
+		(exclude_from_sim no)
+		(at 330.2 98.298 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce40428e-0340-5ff7-8ffe-a8c7ee4cff4f")
+	)
+	(text "  bootloader on first boot."
+		(exclude_from_sim no)
+		(at 330.2 100.457 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3568c7dd-8c5c-501d-9445-58e0e0806cd2")
+	)
+	(text "- Event mode: RDY only on a gesture, so the"
+		(exclude_from_sim no)
+		(at 330.2 102.616 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e7af5973-d7da-5373-a5c6-817fad8cee03")
+	)
+	(text "  bus stays quiet while ANC runs (SDA / SCL"
+		(exclude_from_sim no)
+		(at 330.2 104.775 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74a1c2bc-4190-532a-8e27-9a534475e7a5")
+	)
+	(text "  share the cable with the right audio wires)."
+		(exclude_from_sim no)
+		(at 330.2 106.934 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3daa0369-9982-5673-897f-f72aa427f5cd")
+	)
+	(text "- A window is closed by writing to 0xEEEE,"
+		(exclude_from_sim no)
+		(at 330.2 109.093 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "954e8fb3-3e05-5697-8e75-1b0fc63f8310")
+	)
+	(text "  not by a STOP. The device stretches SCL."
+		(exclude_from_sim no)
+		(at 330.2 111.252 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa7c8dd3-fede-5ccb-8331-d9d9ff70951e")
+	)
+	(text "- Suspend before power-off; wake by"
+		(exclude_from_sim no)
+		(at 330.2 113.411 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d0252fe-fc0f-5f47-84c0-7b6f1587918b")
+	)
+	(text "  addressing it twice, 150 us apart."
+		(exclude_from_sim no)
+		(at 330.2 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "25911ac2-2562-565d-af63-743d77a76d57")
+	)
+	(text "- Touch is optional: the two left-cup buttons"
+		(exclude_from_sim no)
+		(at 330.2 117.729 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c7f6ec3-1162-5ec3-8b02-a09a0e91bd0c")
+	)
+	(text "  do everything if this block is not fitted."
+		(exclude_from_sim no)
+		(at 330.2 119.888 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4709d6c-0aef-54f7-9829-a913b161a33f")
+	)
+	(text "Supply and ordering"
+		(exclude_from_sim no)
+		(at 330.2 129.54 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "3cefcdbe-02a8-5442-80b8-372523e2c695")
+	)
+	(text "IQS550BLQNR: LCSC C5271144, 0 in stock at"
+		(exclude_from_sim no)
+		(at 330.2 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf54e764-9eb0-50de-9d6a-0adca88bd640")
+	)
+	(text "JLCPCB on 2026-12-20: pre-order or consign."
+		(exclude_from_sim no)
+		(at 330.2 136.779 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "396fc3db-4bab-51e3-bed2-d3dbca7fd0e3")
+	)
+	(text "QFN-48 7x7 mm, 0.5 mm pitch, pad to GND_R."
+		(exclude_from_sim no)
+		(at 330.2 138.938 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ffa9a60e-7be3-505a-9fbb-b7c7b8453156")
+	)
+	(text "Capacitors right at pins 7, 38 and 9."
+		(exclude_from_sim no)
+		(at 330.2 141.097 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3d625ce-5f23-59fc-8b09-2606a104b062")
+	)
+	(hierarchical_label "SUB_INT_N"
+		(shape output)
+		(at 91.44 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1ae43336-cc2a-5a76-9bbf-a05da07d23d6")
+	)
+	(hierarchical_label "SDA"
+		(shape bidirectional)
+		(at 91.44 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e0b05514-d6d5-5631-ae2b-44a25feabf0a")
+	)
+	(hierarchical_label "SCL"
+		(shape input)
+		(at 91.44 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "44f70e2a-c3b6-58cd-987f-aadff2fbd201")
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:IQS550")
+		(at 228.6 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "22289c7e-af01-5988-ac4a-41d2a18e306f")
+		(property "Reference" "U852"
+			(at 210.82 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IQS550BLQNR"
+			(at 210.82 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm"
+			(at 228.6 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.azoteq.com/images/stories/pdf/iqs5xx-b000_trackpad_datasheet.pdf"
+			(at 228.6 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Azoteq IQS550 projected-capacitive trackpad controller, 15 Tx x 10 Rx, I2C 0x74, 1.65-3.6 V, QFN-48 7x7 mm. Ships with a bootloader only: the IQS5xx-B000 firmware is loaded over I2C"
+			(at 228.6 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5271144"
+			(at 228.6 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "e5dd4b72-b3c5-5c3c-8c19-6777d8f2053b")
+		)
+		(pin "38"
+			(uuid "cde960f0-3072-5820-9369-97f6ef0d2676")
+		)
+		(pin "9"
+			(uuid "a73138fe-6004-5ff6-aec2-06d23f3cbdbc")
+		)
+		(pin "10"
+			(uuid "52c80630-9d1c-5b63-b51b-85811bc4d69d")
+		)
+		(pin "2"
+			(uuid "05cdb100-e34c-5165-b4d7-da85e862b901")
+		)
+		(pin "11"
+			(uuid "9dbd863b-864e-5fb1-a05e-cef0cf3072e7")
+		)
+		(pin "5"
+			(uuid "7a1976f4-1658-56e8-92b9-6399bc7379df")
+		)
+		(pin "6"
+			(uuid "6e9514e6-87c2-5902-a90c-469559176273")
+		)
+		(pin "3"
+			(uuid "4f28ed15-4557-5888-ad2a-4b1df1411925")
+		)
+		(pin "4"
+			(uuid "24887b00-d95d-5200-bc10-036fd8714d06")
+		)
+		(pin "12"
+			(uuid "4f441cd6-10ac-5870-8e6f-7e62a80e2542")
+		)
+		(pin "8"
+			(uuid "6d6597fd-d80b-5161-acf5-aab94d9ce066")
+		)
+		(pin "37"
+			(uuid "fac34ce1-172a-5a79-8d12-65d3b8fde97d")
+		)
+		(pin "49"
+			(uuid "f529767e-e007-52ab-a5d3-738e1f94970a")
+		)
+		(pin "13"
+			(uuid "2bed0502-fb81-5fc5-9c7b-fb762b98b255")
+		)
+		(pin "15"
+			(uuid "410a2c08-001a-50ce-bed2-505f52d3f22f")
+		)
+		(pin "17"
+			(uuid "de92929e-9db3-5dde-820e-da1ebb452203")
+		)
+		(pin "19"
+			(uuid "4d3f53c4-2ed4-5332-8d27-025891596646")
+		)
+		(pin "21"
+			(uuid "ec26ecfb-78a3-57d2-9edd-91aacdcca367")
+		)
+		(pin "23"
+			(uuid "02a76d81-d6d0-5c09-8746-00571e373e3e")
+		)
+		(pin "25"
+			(uuid "f8311713-e546-54b6-9241-47150ad2fb95")
+		)
+		(pin "27"
+			(uuid "f37ae456-e2e2-51aa-95c9-2be7f21f2724")
+		)
+		(pin "29"
+			(uuid "42590e54-f6ca-5601-8700-26f04492568d")
+		)
+		(pin "31"
+			(uuid "47407c43-ffff-5752-8a8a-48f02b0bb0e0")
+		)
+		(pin "33"
+			(uuid "b2ae9744-bca3-5a4a-9b64-b6b6f680d58f")
+		)
+		(pin "34"
+			(uuid "7ecd7541-d183-5756-a79d-f009c631539b")
+		)
+		(pin "35"
+			(uuid "fcf4278e-960e-51c0-990b-72ca9a78003a")
+		)
+		(pin "36"
+			(uuid "0e49d963-9141-5169-915e-c0d3c6bebebe")
+		)
+		(pin "39"
+			(uuid "3aec17e0-d125-5b40-94c9-e30d4ba99efd")
+		)
+		(pin "40"
+			(uuid "5d86005f-246f-5b34-ad98-33be0d8c1a7d")
+		)
+		(pin "41"
+			(uuid "ba81e176-ddeb-51cf-9016-4c769e5639c6")
+		)
+		(pin "42"
+			(uuid "d2076edb-5223-56f3-bdb8-c65173e18b18")
+		)
+		(pin "43"
+			(uuid "eb01c066-a82a-5d60-b31f-d00c0fa1dd62")
+		)
+		(pin "44"
+			(uuid "ceb8b3f3-2a49-51c3-a241-be845126258e")
+		)
+		(pin "45"
+			(uuid "613ac777-35ea-575c-89d5-9a65e6180097")
+		)
+		(pin "46"
+			(uuid "e2e43afd-b6ab-5ef0-a189-94bbad92a601")
+		)
+		(pin "47"
+			(uuid "8e82c9ce-f3d6-5064-bdfd-63938e940276")
+		)
+		(pin "48"
+			(uuid "9ba759ae-25ca-5f07-a65d-0118a7a4b41d")
+		)
+		(pin "1"
+			(uuid "fb363086-8377-52b8-b3eb-ad898b5e01c6")
+		)
+		(pin "14"
+			(uuid "40cbb585-5e39-5f9e-ae18-abdf42ffc33d")
+		)
+		(pin "16"
+			(uuid "fb3a552f-d10a-527e-b224-01d242959ee9")
+		)
+		(pin "18"
+			(uuid "ba1b0586-77da-589b-8c8a-19a596eded56")
+		)
+		(pin "20"
+			(uuid "29d277a6-49a7-5603-aef8-04e6163a4e88")
+		)
+		(pin "22"
+			(uuid "2ee20969-3432-53ac-a2c4-e66d428ad14f")
+		)
+		(pin "24"
+			(uuid "ab458a75-89e6-56ed-96c4-4f56ec3569bb")
+		)
+		(pin "26"
+			(uuid "5f9db627-a78e-5e29-a4e0-96f66c243429")
+		)
+		(pin "28"
+			(uuid "8a5a7bfe-50c3-5f59-bd3c-0854863c263f")
+		)
+		(pin "30"
+			(uuid "2d30faea-12b5-5bce-a4f0-b177b8c55116")
+		)
+		(pin "32"
+			(uuid "e2743218-34aa-5d5c-b7d7-9fc6c9308692")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "U852")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:XM4_TOUCH_FFC_22")
+		(at 309.88 60.96 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "31299388-ee35-55d2-99aa-2e1572333637")
+		(property "Reference" "J851"
+			(at 314.96 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AFC01-S22FCA-00"
+			(at 314.96 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "openheadphone_jlc:JUSHUO_AFC01-S22FCA-00_1x22-1MP_P0.50mm_Horizontal"
+			(at 309.88 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Sony WH-1000XM4 touch panel flat cable (right cup), 22 core 0.5 mm. Pin functions and electrode pattern ASSUMED, verify on a real unit"
+			(at 309.88 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C262668"
+			(at 309.88 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "396a6d5f-466d-5f48-a9af-6e0d03d2691f")
+		)
+		(pin "2"
+			(uuid "3be88968-8e50-500b-ba34-17380ef10a1e")
+		)
+		(pin "3"
+			(uuid "939c0098-be9d-5bef-8ec8-8da3aa7926d0")
+		)
+		(pin "4"
+			(uuid "d805e642-e6ca-5cf1-bc4a-2b02bad505b6")
+		)
+		(pin "5"
+			(uuid "b6cb0ef2-5c52-5061-9a86-8692606852ce")
+		)
+		(pin "6"
+			(uuid "cc279005-1729-5443-bd27-4bcd69c022ec")
+		)
+		(pin "7"
+			(uuid "ab8ae93a-5d0f-5c3a-af0a-d41c608a97de")
+		)
+		(pin "8"
+			(uuid "87aacda1-44ec-57c6-9099-868741145c19")
+		)
+		(pin "9"
+			(uuid "437919ea-8748-5ec4-a52b-f1a3645cf0d8")
+		)
+		(pin "10"
+			(uuid "b6de51eb-38ac-5bdf-a205-a58c96a8ff02")
+		)
+		(pin "11"
+			(uuid "6475ac2d-7528-5fdc-b35b-3e83c0252b66")
+		)
+		(pin "12"
+			(uuid "86213fdd-393e-563e-b653-b47e6dc847cc")
+		)
+		(pin "13"
+			(uuid "f94f9c65-aaa0-561a-b81f-7be94f0f0b0a")
+		)
+		(pin "14"
+			(uuid "bde4d7bb-c78c-5295-a5a9-162a2c669eae")
+		)
+		(pin "15"
+			(uuid "d42e17e6-d7f5-55de-83e3-e8f50de0d286")
+		)
+		(pin "16"
+			(uuid "aca38dcf-7cf1-5601-9ac0-122178c1ec13")
+		)
+		(pin "17"
+			(uuid "15f5d701-4dec-5941-829e-bca6d2ff96f9")
+		)
+		(pin "18"
+			(uuid "3f68bfa8-7daf-5f36-af58-6efb6b230038")
+		)
+		(pin "19"
+			(uuid "a394a7c7-d5ff-5362-8f79-386a50a4deae")
+		)
+		(pin "20"
+			(uuid "529eabf0-43b8-573e-a912-bfcccc8f39a9")
+		)
+		(pin "21"
+			(uuid "11203f0b-a1e5-5cb7-ae8f-f33ee7829966")
+		)
+		(pin "22"
+			(uuid "0284f46d-bcd0-5593-a593-d28e8b305574")
+		)
+		(pin "MP"
+			(uuid "20e2993d-db0c-5fa6-bb67-8f97c7393d13")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "J851")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 292.1 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d67e76ab-df00-5830-aab7-b54fedd60359")
+		(property "Reference" "#PWR0851"
+			(at 292.1 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 288.76 60.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 292.1 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 292.1 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "182d6a8d-5f91-5986-a298-6b81cf04fde3")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0851")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 292.1 121.92 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e92208c-76ec-57d7-8d04-99236977139c")
+		(property "Reference" "#PWR0852"
+			(at 292.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 288.76 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 292.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 292.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c78f9b51-6227-5cfe-b4ac-a4d197e826c7")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0852")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 309.88 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "84f60d00-9621-50bd-a9b7-9ec4ef15e105")
+		(property "Reference" "#PWR0853"
+			(at 309.88 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 309.88 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 309.88 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 309.88 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7573fd76-c6de-5ce1-9149-e3735a92a6cb")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0853")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 165.1 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c339c986-c417-559d-b058-cc5c23f9eeb6")
+		(property "Reference" "C851"
+			(at 168.402 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 168.402 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 165.1 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 165.1 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 165.1 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c78a5b37-7e68-5b69-9d52-94ff2b9f160e")
+		)
+		(pin "2"
+			(uuid "1d519bc7-fa8f-5f0d-abcb-4b6202d4588c")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "C851")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 165.1 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "186c96b6-e25d-595c-9564-3c11664b7374")
+		(property "Reference" "#PWR0854"
+			(at 165.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 165.1 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 165.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eba5526a-b05d-5f3f-9395-a6b49b130b92")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0854")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 177.8 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86c74aaa-f70d-5eab-b223-0293949315e5")
+		(property "Reference" "C852"
+			(at 181.102 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 181.102 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 177.8 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 177.8 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 177.8 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "efb4c3aa-6abc-573e-ae14-f51c9362d721")
+		)
+		(pin "2"
+			(uuid "ecb74807-91ff-5858-9467-95b3670ca55c")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "C852")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 177.8 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "772e6ccc-ece7-5620-8bf7-7ee5d7e70fbc")
+		(property "Reference" "#PWR0855"
+			(at 177.8 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 177.8 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 177.8 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0f92de9-3934-58fa-a0fc-f318a84c3bce")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0855")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 190.5 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4039aefb-6e18-577f-ae7b-d2c0cd2e0781")
+		(property "Reference" "C853"
+			(at 193.802 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100p"
+			(at 193.802 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 190.5 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 190.5 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1546"
+			(at 190.5 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4bfb18a7-29f5-5930-8c19-0c3befc3eef6")
+		)
+		(pin "2"
+			(uuid "be2ceddc-7e53-55b8-99c4-ac54c1bb54c0")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "C853")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 190.5 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8233ea0-7ea1-5351-8a05-25c488bd20ff")
+		(property "Reference" "#PWR0856"
+			(at 190.5 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 190.5 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 190.5 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b68617f-e55b-56fe-b8fa-bedc043d4590")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0856")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 190.5 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b42d32d-df5c-567c-81fd-2a74fe5be7ed")
+		(property "Reference" "C854"
+			(at 193.802 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100p"
+			(at 193.802 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 190.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 190.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1546"
+			(at 190.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e8f0f07-1438-53d5-9dbd-4d1f844e6168")
+		)
+		(pin "2"
+			(uuid "67cceb49-3137-5c25-bac9-8201919a0217")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "C854")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 190.5 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2bdd8394-c25a-5d3b-bfde-242b9ed25926")
+		(property "Reference" "#PWR0857"
+			(at 190.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 190.5 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 190.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd412d9e-3d85-5de8-af17-575d293bebfc")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0857")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 177.8 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "157b6343-82b6-55d1-81e5-f1e68c09c64f")
+		(property "Reference" "C855"
+			(at 181.102 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 181.102 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 177.8 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 177.8 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 177.8 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3013a351-58ed-5cb4-8eb1-9d5f1f5d30a5")
+		)
+		(pin "2"
+			(uuid "b33593e7-0e22-534e-8ea8-bd69c4213475")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "C855")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 177.8 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "813c78e8-7095-57dc-9f43-49a07f46e13d")
+		(property "Reference" "#PWR0858"
+			(at 177.8 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 177.8 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 177.8 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00f63e5c-17d1-59c3-bfdd-f4d80582e84c")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0858")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 180.34 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fbaef46d-7919-5c06-a62a-8d4931d4b2e3")
+		(property "Reference" "C856"
+			(at 183.642 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 183.642 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 180.34 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 180.34 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 180.34 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a52bba24-2747-5146-b267-091c01ea4ee5")
+		)
+		(pin "2"
+			(uuid "4c042e96-bd0d-572e-8d62-17be67661921")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "C856")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 180.34 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79296cf0-f1e6-5b18-8240-104fcc796a27")
+		(property "Reference" "#PWR0859"
+			(at 180.34 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 180.34 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 180.34 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 180.34 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b48aa216-44d7-52ec-aa86-2628f81cf264")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0859")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 167.64 104.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ab4100c2-3b91-5177-998e-aef2f1737079")
+		(property "Reference" "TP851"
+			(at 167.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP_T_NRST"
+			(at 162.64 104.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 167.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 167.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 167.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f4b7497-9891-564a-9dac-d6f15d693c7d")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "TP851")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 203.2 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9cfda228-a9ec-512b-8165-ebed7d035998")
+		(property "Reference" "TP852"
+			(at 203.2 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP_T_PGM"
+			(at 198.2 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 203.2 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 203.2 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 203.2 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a0975ff-2a04-5a7d-9686-c1fbbffd8830")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "TP852")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 194.31 121.92 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a81ceea4-9787-553e-bad8-e57fe555db8e")
+		(property "Reference" "C857"
+			(at 194.31 116.332 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10n"
+			(at 194.31 118.364 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 194.31 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 194.31 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15195"
+			(at 194.31 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "492e8d17-7020-5583-bb70-1425eaefec6d")
+		)
+		(pin "2"
+			(uuid "ad14299a-c74e-54c3-8283-2ddef64852a0")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "C857")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 203.2 127 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2dddd8a1-f9f7-530f-9802-f79399808954")
+		(property "Reference" "TP853"
+			(at 203.2 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP_T_RDY"
+			(at 203.2 132.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 203.2 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 203.2 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 203.2 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b89094d1-f3e8-5876-964a-d281f2ce85bf")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "TP853")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:2N7002")
+		(at 160.02 121.92 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70ceecc4-3e35-5c9d-a4bf-3afb35fa7553")
+		(property "Reference" "Q851"
+			(at 154.94 120.015 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 154.94 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 160.02 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+			(at 160.02 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 160.02 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8545"
+			(at 160.02 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7f741af-6761-54d8-ac9d-a528e180d95f")
+		)
+		(pin "2"
+			(uuid "8e2f19b8-419c-5326-8a99-d4559e4a0302")
+		)
+		(pin "3"
+			(uuid "4d3f13bf-64b5-5eef-994a-4ffbdd7c94ce")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "Q851")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 177.8 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8f5698d0-ac7f-55da-8081-8b97141dbfea")
+		(property "Reference" "R851"
+			(at 180.086 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 180.086 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 177.8 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 177.8 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 177.8 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7dbec8a8-7711-5a31-8853-2675fd90e3e2")
+		)
+		(pin "2"
+			(uuid "9bd3954f-216b-57ff-83af-be4e9be53b79")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "R851")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 177.8 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "67f3d240-7ce3-57dd-94b4-a6ede0923755")
+		(property "Reference" "#PWR0860"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 177.8 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c4beb9b-6f2e-5f1d-816a-ab56fae88dee")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0860")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 157.48 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a4d404e0-4921-58e5-90db-30ea38df21d0")
+		(property "Reference" "#PWR0861"
+			(at 157.48 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 157.48 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 157.48 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 157.48 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af58c2b3-bbde-571c-9317-151df64f2295")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0861")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 151.13 114.3 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e9092227-a68a-5ae4-bebd-19e66ff3558a")
+		(property "Reference" "R852"
+			(at 151.13 109.728 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 151.13 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 151.13 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 151.13 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 151.13 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4f449e3-67e2-5a5a-9641-df3fa936fa7e")
+		)
+		(pin "2"
+			(uuid "3d741628-8d2e-5413-8115-2723c3e13551")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "R852")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 200.66 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df9f826b-b605-58f7-af59-f856857bdc85")
+		(property "Reference" "R853"
+			(at 202.946 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 202.946 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 200.66 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 200.66 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 200.66 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4985f7b-b3ad-5eb4-bbde-8ca2938a5e51")
+		)
+		(pin "2"
+			(uuid "402246e9-b7a1-54ef-88ce-d40438bc0a03")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "R853")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 200.66 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae913d89-aa3d-5db4-b7b9-128e78aa3fd9")
+		(property "Reference" "#PWR0862"
+			(at 200.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 200.66 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 200.66 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "639f47ea-6437-556c-94ef-f7e41dab062d")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0862")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 223.52 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9bcfb128-ce21-53da-a8b0-9614edc8aed8")
+		(property "Reference" "#PWR0863"
+			(at 223.52 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 223.52 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 223.52 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 223.52 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "edb6f5d9-07b8-5079-9d53-860a429afac0")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0863")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Linear:XC6206PxxxMR")
+		(at 111.76 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b8793199-cd95-5daf-a6d6-d19305510d0d")
+		(property "Reference" "U851"
+			(at 107.95 62.865 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "XC6206P332MR"
+			(at 111.76 62.865 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
+			(at 111.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.torexsemi.com/file/xc6206/XC6206.pdf"
+			(at 111.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Positive 60-250mA Low Dropout Regulator, Fixed Output, SOT-23"
+			(at 111.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5446"
+			(at 111.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1ffb7156-5769-50d7-b74b-7c99282c7754")
+		)
+		(pin "2"
+			(uuid "ed337bcc-e4e9-5c9d-973c-d632e39db6c2")
+		)
+		(pin "3"
+			(uuid "506f5ba2-f8bb-549a-860b-0ba0670b3233")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "U851")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:VSYS_R")
+		(at 91.44 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "977be1c5-8f18-59ab-8f09-8a716bec1020")
+		(property "Reference" "#PWR0864"
+			(at 91.44 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS_R"
+			(at 91.44 62.484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name VSYS_R (system rail on the SUB R board, at the charger output; reaches MAIN L's VSYS through relay cable wires 1-2, 3.0-4.6 V, always live)"
+			(at 91.44 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "45d018b0-2df4-5422-ac24-87315fd1bed9")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0864")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 97.79 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce480d74-3158-58f2-b209-18721e05d75d")
+		(property "Reference" "C858"
+			(at 94.488 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1u"
+			(at 94.488 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 97.79 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 97.79 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 97.79 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0ed6929-89d8-55aa-930c-ed3d72eb8ac9")
+		)
+		(pin "2"
+			(uuid "e5dfe8b5-70b3-54dc-9ba1-741176c4350d")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "C858")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 97.79 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07844c75-36c5-55f1-b385-d1135be6c9c2")
+		(property "Reference" "#PWR0865"
+			(at 97.79 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 97.79 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 97.79 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79a8b32c-60ec-5a83-afbb-30abc7b05087")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0865")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 125.73 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "62137e6c-0a71-52e6-b0b1-06113f6d3223")
+		(property "Reference" "C859"
+			(at 129.032 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 129.032 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "809d8c4e-9df1-5788-8c39-fb98daba1704")
+		)
+		(pin "2"
+			(uuid "bc4d9475-84ed-5307-aace-445e97952956")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "C859")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 125.73 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eeb75d3e-9602-5477-9115-762473698138")
+		(property "Reference" "#PWR0866"
+			(at 125.73 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 125.73 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 125.73 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "282cdb4e-4691-5477-a35c-47e7b5a23889")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0866")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "openheadphone_jlc:GND_R")
+		(at 111.76 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a10a1e9-4b59-55f3-9e10-3a13536ae030")
+		(property "Reference" "#PWR0867"
+			(at 111.76 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_R"
+			(at 111.76 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND_R (ground of the SUB R board; meets MAIN L's GND only through relay cable wires 3-4)"
+			(at 111.76 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8fd94d9c-5cf6-54b5-818d-8d34d921dc4a")
+		)
+		(instances
+			(project "OpenHeadphone"
+				(path "/5636373b-162e-50fe-939d-e4413bafc4ad/2a10367b-5c19-5102-9d7e-e0a442ca8423/58983396-fbb7-53d8-9272-2ae3fffc02c0"
+					(reference "#PWR0867")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

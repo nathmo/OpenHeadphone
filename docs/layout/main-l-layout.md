@@ -3,7 +3,7 @@
 Status: phase 1 only. The board has an outline, a stack-up, rules, all 244 MAIN L footprints imported
 and a placement study. Nothing is routed.
 
-The PCB file also holds the 45 footprints of the right-cup board (SUB R, references 8xx). That board has no outline yet, so `place.py` sets them down in a grid below MAIN L and leaves them out of the placement. Its nets are separate from MAIN L's (GND_R, VSYS_R), so no ratsnest line joins the two boards.
+The PCB file also holds the 64 footprints of the right-cup board (SUB R, references 8xx, touch controller included). That board has a provisional outline, drawn to the right of MAIN L (see [SUB R outline](#sub-r-outline) below), but no placement: `place.py` sets its footprints down in a grid below MAIN L. Its nets are separate from MAIN L's (GND_R, VSYS_R), so no ratsnest line joins the two boards.
 
 **Do not order this board.** The outline, the hole positions and the connector positions are
 estimates read from two teardown photos, good to about 1.1 mm. They must be replaced by caliper
@@ -55,6 +55,25 @@ the mirrored bottom photo; the largest disagreement between the two is 0.33 mm.
 Not reproduced: the break-off stub on the right edge (y 20.7 to 23.5) and the small relief
 notches. The holes are drawn as cut-outs, not as plated pads. Lens distortion and perspective
 were not corrected; both photos are close to square-on.
+
+## SUB R outline
+
+A first outline for the right-cup board is on Edge.Cuts, 60 mm to the right of MAIN L. It is weaker than the MAIN L outline in two ways:
+
+- **It is traced from an XM3 board**, not an XM4: one spare-part listing photo ("For Sony WH1000XM3 Right Ear PCB"). The XM4 board is believed to be close. That is not checked.
+- **The scale is a guess.** No connector pitch can be read in the photo, so the scale comes from assumed part sizes (an 8 mm sticker, 0805 capacitors, a 2520 inductor, a 2.2 mm screw hole). They agree within 10 %, which is 6 mm over the length of the board.
+
+| Item | Value |
+|---|---|
+| Size | 63.05 x 36.75 mm, each within 6.6 mm. Area 687 mm2 |
+| Shape | crescent, 11 to 13 mm wide; outer edge two arcs (r 27.4 and 45.2 mm), inner edge one arc (r 29.7 mm), V notch before the right arm |
+| H1 | (4.05, 4.95), 4.4 mm |
+| H2 | (6.40, 21.75), 2.2 mm |
+| H3 | (33.05, 32.20), 3.5 mm, has a plated ring on the original |
+
+The shape itself follows the photo within about 0.3 mm at the adopted scale. Not reproduced: a notch with a gold tab on the outer edge and a gold part in the step of the right arm.
+
+To change it: edit `S`, `VERTS` or `HOLES_PX` in `scripts/layout/sub_r_outline_from_photo.py`, run it (it writes `sub-r-outline.json`), then run `scripts/layout/board_setup.py --drawings-only` with KiCad's Python. The photo is not stored in the repository.
 
 ## Stack-up and rules
 

@@ -8,7 +8,7 @@
 		(title "Both boards: MAIN L, relay cable, SUB R")
 		(rev "A")
 		(company "OpenHeadphone")
-		(comment 1 "Both boards sheet 1 of 8")
+		(comment 1 "Both boards sheet 1 of 9")
 	)
 	(lib_symbols
 		(symbol "openheadphone_jlc:GND_R"
