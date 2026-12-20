@@ -12,6 +12,7 @@
 		(rev "0.1")
 		(company "github.com/nathmo/OpenHeadphone")
 		(comment 1 "Repo scaffold: ESP32-S31-WROOM-1 on a 40 x 40 mm 4-layer board")
+		(comment 2 "Licence: CERN-OHL-S-2.0, see LICENSE and NOTICE")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -159,6 +160,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1131,6 +1133,30 @@
 				(size 1.5 1.5)
 				(thickness 0.224999)
 			)
+		)
+	)
+	(gr_text "Source: github.com/nathmo/OpenHeadphone"
+		(at 120 133 0)
+		(layer "B.SilkS")
+		(uuid "682718c8-db0b-480f-9796-6685e4caf4a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "Licence: CERN-OHL-S-2.0"
+		(at 120 136 0)
+		(layer "B.SilkS")
+		(uuid "934efd72-c5e1-476a-ad4b-48ff6f2ff160")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
 		)
 	)
 	(embedded_fonts no)

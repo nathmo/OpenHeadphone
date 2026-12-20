@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MPL-2.0
 """Turn raw kicad-cli fabrication outputs into the files JLCPCB asks for.
 
 Usage: python3 scripts/jlc_package.py TMP_DIR OUT_DIR NAME

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 name: Export KiCad outputs
 
 # Schematic PDF, layout PDF, 3D STEP, 3D renders and JLCPCB fabrication

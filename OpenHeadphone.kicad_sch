@@ -9,6 +9,7 @@
 		(rev "0.1")
 		(company "github.com/nathmo/OpenHeadphone")
 		(comment 1 "Repo scaffold: ESP32-S31-WROOM-1 only")
+		(comment 2 "Licence: CERN-OHL-S-2.0, see LICENSE and NOTICE")
 	)
 	(lib_symbols
 		(symbol "openheadphone_jlc:ESP32-S31-WROOM-1"

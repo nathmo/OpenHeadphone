@@ -1,0 +1,47 @@
+OpenHeadphone
+Copyright (c) 2026 the OpenHeadphone contributors
+
+Source location: https://github.com/nathmo/OpenHeadphone
+
+This repository is licensed per folder:
+
+  Hardware design files (OpenHeadphone.kicad_pro, .kicad_sch, .kicad_pcb,
+  .kicad_dru, fp-lib-table, sym-lib-table) and the generated files in
+  exports/:
+      CERN Open Hardware Licence Version 2 - Strongly Reciprocal
+      (CERN-OHL-S-2.0), see LICENSE
+
+  lib/ (symbols, footprints, 3D models):
+      CC-BY-SA-4.0 with the KiCad library exception, see lib/README.md
+      and LICENSES/CC-BY-SA-4.0.txt
+
+  scripts/, .github/ and firmware (when it exists):
+      Mozilla Public License 2.0 (MPL-2.0), see LICENSES/MPL-2.0.txt
+
+  docs/ and README.md:
+      CC-BY-SA-4.0, see LICENSES/CC-BY-SA-4.0.txt
+
+  datasheets/:
+      Not covered by any of the above. Copyright of their manufacturers,
+      mirrored for convenience.
+
+Hardware notice (CERN-OHL-S-2.0):
+
+  This source describes Open Hardware and is licensed under the
+  CERN-OHL-S v2.
+
+  You may redistribute and modify this source and make products using it
+  under the terms of the CERN-OHL-S v2 (https://ohwr.org/cern_ohl_s_v2.txt).
+
+  This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY,
+  INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A
+  PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable
+  conditions.
+
+  As per CERN-OHL-S v2 section 4, should you produce hardware based on
+  this source, you must where practicable keep the Source Location
+  visible on the product (the PCB silkscreen already carries it), or
+  else on its packaging or documentation.
+
+Trademarks: not affiliated with, endorsed by, or sponsored by Sony, Bose
+or any other manufacturer. Product names only describe compatibility.

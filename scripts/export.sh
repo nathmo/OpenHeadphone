@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MPL-2.0
 # Export schematic PDF, layout PDF, 3D STEP, 3D renders and the JLCPCB
 # fabrication files (Gerber zip, BOM CSV, placement CSV) into exports/.
 # Used by .github/workflows/export.yml; also runs locally:

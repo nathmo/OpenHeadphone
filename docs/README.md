@@ -12,3 +12,5 @@ Design notes that are too detailed for the main [README](../README.md).
 Datasheets live in [../datasheets/](../datasheets/), listed in [INDEX.csv](../datasheets/INDEX.csv) (`file,value,lcsc,references`).
 
 Photos and scans: put them next to the worksheet, in `teardown/<donor>/` (e.g. `teardown/sony-wh-1000xm4/main-board-top.jpg`). Keep each image under about 1 MB.
+
+License: the docs are [CC BY-SA 4.0](../LICENSES/CC-BY-SA-4.0.txt). See [NOTICE](../NOTICE) for the rest of the repository.

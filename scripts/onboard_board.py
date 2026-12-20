@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MPL-2.0
 """Save a copy of a KiCad board with every footprint outside the Edge.Cuts
 outline removed (parts parked off-board for the JLC BOM/placement).
 

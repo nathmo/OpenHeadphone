@@ -49,6 +49,7 @@ KICAD_PYTHON="/c/Program Files/KiCad/10.0/bin/python.exe" scripts/export.sh
 ```
 OpenHeadphone.kicad_pro/.kicad_sch/.kicad_pcb/.kicad_dru   KiCad 10 project
 fp-lib-table, sym-lib-table      project libraries (${KIPRJMOD}/lib/...)
+lib/README.md                    library license (CC BY-SA 4.0) and where each part comes from
 lib/openheadphone_jlc.kicad_sym  symbols (ESP32-S31-WROOM-1, ...)
 lib/openheadphone_jlc.pretty/    footprints
 lib/openheadphone_jlc.3dshapes/  STEP models, vendored so CI renders them
@@ -59,6 +60,7 @@ scripts/export.sh                kicad-cli exports (PDF, STEP, renders, JLC file
 scripts/jlc_package.py           Gerber zip + JLC BOM/CPL
 scripts/onboard_board.py         board copy without off-board parts (for STEP/renders)
 .github/workflows/export.yml     runs export.sh on every design change
+LICENSE, NOTICE, LICENSES/       per-folder licenses, see License and trademarks
 ```
 
 Notes on the S31 parts (how the footprint was made, pin map, what to check before ordering): [docs/parts/esp32-s31-wroom-1.md](docs/parts/esp32-s31-wroom-1.md).
@@ -584,6 +586,16 @@ Open an issue or a discussion. In the VibePCB spirit, AI-assisted contributions 
 
 ## License and trademarks
 
-**License: [Mozilla Public License 2.0](LICENSE)** for everything in this repository (hardware design files, scripts, docs). Datasheets in `datasheets/` belong to their manufacturers and are mirrored for convenience.
+Licensed per folder. Details and the copyright notice are in [NOTICE](NOTICE):
+
+| What | License | In short |
+|---|---|---|
+| Hardware: KiCad project files, `exports/` | [CERN-OHL-S-2.0](LICENSE) (strongly reciprocal) | Anyone may make, modify and sell boards. If you ship boards from a **modified** design, you must publish the modified design. Keep the source URL on the board |
+| `lib/`: symbols, footprints, 3D models | [CC BY-SA 4.0 + KiCad exception](lib/README.md) | Use the parts in any design, with no obligations. Some files are derived from KiCad's library, which requires this license |
+| `scripts/`, CI, firmware (later) | [MPL-2.0](LICENSES/MPL-2.0.txt) | Changes to these files stay open. Linking Espressif's closed Bluetooth libraries is fine |
+| `docs/`, this README | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) | Share and adapt with attribution, same license |
+| `datasheets/` | Their manufacturers' | Mirrored for convenience |
+
+The ESP32 module, the ANC codec and other bought parts count as "Available Components" under CERN-OHL-S: their internals don't have to be open.
 
 **Trademarks:** this project is **not affiliated with, endorsed by, or sponsored by Sony, Bose or any other manufacturer.** Product names are used only to describe compatibility ("compatible with WH-1000XM4"). Opening your headphones voids any remaining warranty. You do it at your own risk.
