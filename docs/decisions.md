@@ -21,7 +21,7 @@ Nothing here has been built or measured. Donor facts come from published teardow
 |---|---|---|
 | D4 | ADAU1787 codec | Best documented, one chip for both ears. Not stocked at LCSC, needs a 6-layer board with via-in-pad, and needs one binary blob exported from ADI's closed tool |
 | D7 | No touch: two buttons control everything | Play, pause, volume and skip become multi-press gestures on the left cup, or stay on the phone |
-| D8b | The full parts list does not fit the left board | microSD next to the radio module is the problem. Decide where the SD socket goes before layout continues |
+| D8b | The left board is over 80 % full | Everything now has a place, microSD included, but only after the debug parts moved to a dev-board branch. Routing a board that full is the next risk; a few millimetres more outline would help |
 | D9 | Every donor pinout is a guess | The schematic is complete, but the pin order on five connectors and eighteen solder pads is unverified |
 
 ## D1. Two boards: MAIN L (left cup) and SUB R (right cup)
@@ -155,7 +155,7 @@ SUB R is now a charger, a fuel gauge, connectors and one transistor. That transi
 - **Charge light.** The red LED by the USB port was driven by the microcontroller. It is now lit whenever USB power is present. Charging and full are shown by the two LEDs on the left cup.
 - **Charger and gauge alerts.** Their interrupt pins go to test pads. The ESP32 polls both chips over I2C about once a second instead.
 
-**If touch is wanted back,** the 14 cable wires do not change: a touch controller would sit on the same I2C bus and share the wake wire.
+**If touch is wanted back,** the 14 cable wires do not change: a touch controller would sit on the same I2C bus and share the wake wire. It would not need a microcontroller either. I2C trackpad controllers exist that scan an electrode grid and report taps and swipes by themselves (Azoteq's IQS5xx family is the one to check first: 15 × 10 lines on the largest part, from memory, not verified against a datasheet). The earlier "no dedicated IC" verdict only looked at 15- and 16-channel button chips. Choosing one needs the row and column split of Sony's 22-line panel, which has to be measured.
 
 ## D8. microSD on MAIN L
 
@@ -170,18 +170,28 @@ What exists for MAIN L ([details](layout/main-l-layout.md)):
 - **All 244 MAIN L footprints imported** from the schematic, parity clean. (The 45 SUB R footprints are in the same file, set aside below the board.)
 - **A placement study**, parts on both sides, connectors and wire pads at the stock positions.
 
-**Verdict: the full parts list does not fit.** Both sides are over 80 % full and 57 footprints have no place: 35 test pads, 20 not-fitted options, and 2 real parts (the BOOT switch and one SD capacitor). One-sided assembly is out of the question: the placed parts need 1642 mm² and one side offers 1100 mm².
+**First verdict: the full parts list did not fit.** With every test pad and option, 57 footprints had no place: 41 test pads' worth of debug access, 20 not-fitted options and the BOOT switch were competing with the microSD socket.
 
-| Way out | Frees | Costs |
-|---|---|---|
-| Move the microSD socket off this board (D8) | about 280 mm²: nearly everything then fits | SD needs its own small board or flex, or goes away |
-| Drop spare-GPIO test pads and the BOOT switch, shrink the other test pads | most of the 153 mm² of pads | Harder bring-up and debugging |
-| 0201 passives | not calculated | No hand rework |
-| Smaller flex connectors | a few mm² each | The Jushuo parts are already bigger than Sony's and overlap the board edge by 0.1 mm |
+**Update 2026-12-20: production and dev board are split, and production fits.**
 
-**I did not route it, on purpose.** The outline is uncertain by more than a connector pitch, every donor pinout is a guess, and the parts list has to shrink first. A routed board today would be redone from scratch after the first real teardown. The scripts that produced the outline, import and placement are re-runnable, so that work is not lost.
+- **Branch `devboard`** keeps the complete schematic: every test pad, every not-fitted option, the BOOT switch. It is meant for a 100 × 100 mm bring-up board with four mounting holes. That board is not laid out yet.
+- **Production (this branch)** keeps the same schematic, but 57 symbols are marked "not on board": 36 of the 41 test pads, the 20 not-fitted options and the BOOT switch. The circuit and the nets are identical on both branches, so a fix made on one applies cleanly to the other.
+- **What production keeps for flashing and recovery:** pads for +3V3, EN, BOOT, UART RX and TX.
+- **Result:** all 187 MAIN L parts have a place on the stock outline, microSD socket included.
 
-**Why you should care.** The SD card is one of the four headline features, and it is the part that does not fit next to an 18 × 25 mm radio module. This is the decision to make before layout continues. The module is also 3.1 mm tall where Sony's parts are about 2 mm: if the cavity does not allow that, the alternative is the bare ESP32-S31 chip with its own antenna design, which costs the pre-certified radio.
+**It is still tight.** The top side is 84 % full and the bottom 81 %. Five courtyards overlap the radio module's (two flex connectors and three wire pads, all at Sony's positions). One-sided assembly remains impossible. A placement that full may not route on 6 layers.
+
+**Can the board be bigger?** Probably, by a few millimetres. Teardown photos show free cup floor beside and below the stock board. What limits it:
+
+- The relay header, the flex connectors and the wire-pad row have to stay where Sony put them, because the donor cables are that long. The board can grow past them, but the cables then lie across the new area, so only the underside of it is usable.
+- The right edge is the antenna and sits near the cup wall.
+- What is under the free floor (driver vents, posts, the feedback mic) cannot be read from photos.
+
+So the outline stays at Sony's size until a real cup is measured. Growing it afterwards is cheap: the placement is scripted from the outline file.
+
+**I did not route it, on purpose.** The outline is uncertain by more than a connector pitch and every donor pinout is a guess. A routed board today would be redone after the first real teardown. The scripts that produced the outline, import and placement are re-runnable, so that work is not lost.
+
+The module is 3.1 mm tall where Sony's parts are about 2 mm: if the cavity does not allow that, the alternative is the bare ESP32-S31 chip with its own antenna design, which costs the pre-certified radio.
 
 The fabrication files in `exports/` (Gerbers, placement) come from this unrouted study. **Do not order them.**
 

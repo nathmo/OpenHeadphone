@@ -172,23 +172,17 @@ def main():
             log.append(f"update  {ref}: {', '.join(ch[:6])}{' ...' if len(ch) > 6 else ''}")
 
     # ---- footprints no longer in the schematic ------------------------------
+    # pcbnew's Python wrappers stop working on a board after Remove(), so everything that
+    # reads footprints (nets in use, verification) runs first and the removals come last
+    kept, doomed = [], []
     for fp in list(board.GetFootprints()):
-        if fp.IsBoardOnly() or fp.m_Uuid.AsString() in used:
-            continue
-        log.append(f"remove  {fp.GetReference()} ({fp.GetFPIDAsString()})")
-        board.Remove(fp)
-
-    # ---- drop nets nothing uses any more ------------------------------------
-    in_use = {p.GetNetname() for fp in board.GetFootprints() for p in fp.Pads()}
+        (kept if fp.IsBoardOnly() or fp.m_Uuid.AsString() in used else doomed).append(fp)
+    in_use = {p.GetNetname() for fp in kept for p in fp.Pads()}
     in_use |= {t.GetNetname() for t in board.GetTracks()}
     in_use |= {z.GetNetname() for z in board.Zones()}
-    for name, net in list(board.GetNetsByName().items()):
-        name = str(name)
-        if name and name not in in_use and net.GetNetCode() > 0:
-            board.RemoveNative(net) if hasattr(board, "RemoveNative") else board.Remove(net)
 
     # ---- verification: every schematic pin with a net has a pad on that net --
-    fps = {fp.GetReference(): fp for fp in board.GetFootprints() if not fp.IsBoardOnly()}
+    fps = {fp.GetReference(): fp for fp in kept if not fp.IsBoardOnly()}
     n_pins = 0
     for netname, nodes in nets.items():
         for ref, pin in nodes:
@@ -202,6 +196,15 @@ def main():
             if pads and any(p.GetNetname() != netname for p in pads):
                 problems.append(f"{ref}.{pin}: pad net differs from schematic net {netname}")
     missing = sorted(r for r, c in comps.items() if not c.no_board and r not in fps)
+
+    for fp in doomed:
+        log.append(f"remove  {fp.GetReference()} ({fp.GetFPIDAsString()})")
+        board.Remove(fp)
+    # ---- drop nets nothing uses any more ------------------------------------
+    for name, net in list(board.GetNetsByName().items()):
+        name = str(name)
+        if name and name not in in_use and net.GetNetCode() > 0:
+            board.RemoveNative(net) if hasattr(board, "RemoveNative") else board.Remove(net)
 
     for line in log:
         print(line)

@@ -21,9 +21,9 @@ The schematic of rev A is drawn: [PDF, 8 sheets](exports/OpenHeadphone_schematic
 
 Sheet 1 shows both boards and the 14-wire headband cable between them. The schematic passes KiCad's electrical rules check (two accepted exclusions, explained in the decisions document). Nothing has been built, and every donor connector pinout is still an assumption from photos.
 
-**Read [docs/decisions.md](docs/decisions.md) first.** It lists every trade-off made on the way. Three changed the original brief and are accepted: USB runs at Full-Speed, aux works only when the headphone is powered, and there is no touch panel. One is still open: the full parts list does not yet fit the left board.
+**Read [docs/decisions.md](docs/decisions.md) first.** It lists every trade-off made on the way. Three changed the original brief and are accepted: USB runs at Full-Speed, aux works only when the headphone is powered, and there is no touch panel. One risk is still open: the left board is over 80 % full on both sides.
 
-The MAIN L board has an outline traced from teardown photos and a placement study, but it is **not routed** ([layout notes](docs/layout/main-l-layout.md)). The Gerber and placement files below come from that study: **do not order them.**
+The MAIN L board has an outline traced from teardown photos and a placement study in which every part has a place, but it is **not routed** ([layout notes](docs/layout/main-l-layout.md)). The Gerber and placement files below come from that study: **do not order them.**
 
 ### 3D view
 

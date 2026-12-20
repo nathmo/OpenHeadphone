@@ -132,6 +132,8 @@ possible: the parts now on the board need 1642 mm2 and the top offers 1100 mm2.
 
 ### What does not fit
 
+**Update 2026-12-20:** this section describes the first study, with every test pad and option on the board. Production now leaves 57 debug-only symbols off the board (36 test pads, the 20 not-fitted options, the BOOT switch; they live on the `devboard` branch), and all 187 remaining MAIN L parts have a place: top 84 % full, bottom 81 %. See D8b in [decisions.md](../decisions.md). The numbers below are kept as the record of why.
+
 57 footprints, 255 mm2 of courtyard, have no place:
 
 | Group | Count | Area | Parts |
