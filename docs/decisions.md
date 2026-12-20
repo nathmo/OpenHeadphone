@@ -13,6 +13,8 @@ Nothing here has been built or measured. Donor facts come from published teardow
 | D3 | Aux only when powered is acceptable | Nothing. Closed (the "why not bypass all the time" question is answered in D3) |
 | D7 | Drop touch | The right-cup microcontroller, its always-on regulator and the touch connector are gone |
 
+**The schematic is edited by hand from here.** It was first drawn by a Python generator. The generator is removed so that it cannot overwrite manual work; it is still in the history at commit `817c15a` (`scripts/schematic/`, `scripts/schgen/`). The KiCad files are now the source of truth. They have only been checked with `kicad-cli` (ERC, netlist, PDF), never opened in the KiCad window: do that first, and tell me if anything looks off. The layout scripts in `scripts/layout/` read the schematic through its netlist, so they keep working after manual edits.
+
 ## Still open: what I would look at first
 
 | # | Decision | Why you should care |
