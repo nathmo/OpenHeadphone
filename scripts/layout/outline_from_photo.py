@@ -78,7 +78,13 @@ HOLES_PX = {
 # ---- outline, mm, top view, clockwise from the top-left corner ---------------
 # r = corner radius. Values are the mean of both photos, rounded to 0.05 mm.
 W = r05(((TOP["right"] - TOP["left"]) / S_TOP + (BOT["right"] - BOT["left"]) / S_BOT) / 2)
-H = r05(((TOP["bottom"] - TOP["top"]) / S_TOP + (BOT["bottom"] - BOT["top"]) / S_BOT) / 2)
+H_STOCK = r05(((TOP["bottom"] - TOP["top"]) / S_TOP + (BOT["bottom"] - BOT["top"]) / S_BOT) / 2)
+# Our board is longer than Sony's: the bottom edge (the wire-pad side) is moved out by this
+# much. PROVISIONAL: teardown photos show free cup floor there, nothing was measured. The
+# wire pads, connectors and holes stay at Sony's positions, so the donor wires cross the
+# added strip on the top side; set to 0 to get the stock outline back.
+GROW_BOTTOM = 4.0
+H = H_STOCK + GROW_BOTTOM
 STEP = 0.5          # the two ends of the bottom edge sit about 0.5 mm higher
 OUTLINE = [
     dict(x=0.0, y=0.0, r=1.2),            # top-left, rounded (bottom photo; finger in the top photo)
@@ -179,6 +185,9 @@ def build():
             scale_references_top=refs, scale_references_bottom=refs_b,
             edges_px_top=TOP, edges_px_bottom=BOT),
         size=[W, H],
+        stock_size=[W, H_STOCK],
+        grown="bottom edge moved out by %.1f mm beyond the stock outline (provisional, not "
+              "measured); holes, connectors and wire pads are at the stock positions" % GROW_BOTTOM,
         outline=OUTLINE,
         not_reproduced=NOT_REPRODUCED,
         holes=holes,

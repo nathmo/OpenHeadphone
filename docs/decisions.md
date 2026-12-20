@@ -4,6 +4,9 @@ Every trade-off made while turning the [README brief](../README.md) into a schem
 
 Nothing here has been built or measured. Donor facts come from published teardowns and photos ([teardown worksheet](teardown/sony-wh-1000xm4.md)), not from a real unit. Anything marked **assumed** must be checked with a multimeter on a real XM4 before boards are ordered.
 
+> [!WARNING]
+> **Before any board is ordered: open a real WH-1000XM4 and check everything in [D9](#d9-what-is-assumed-about-the-donor).** All donor pinouts, pad positions and the outline are assumptions from photos. The same warning is on sheet 1 of the schematic and at the top of the README.
+
 ## Reviewed on 2026-12-20
 
 | # | Your answer | What changed |
@@ -21,7 +24,7 @@ Nothing here has been built or measured. Donor facts come from published teardow
 |---|---|---|
 | D4 | ADAU1787 codec | Best documented, one chip for both ears. Not stocked at LCSC, needs a 6-layer board with via-in-pad, and needs one binary blob exported from ADI's closed tool |
 | D7 | No touch: two buttons control everything | Play, pause, volume and skip become multi-press gestures on the left cup, or stay on the phone |
-| D8b | The left board is over 80 % full | Everything now has a place, microSD included, but only after the debug parts moved to a dev-board branch. Routing a board that full is the next risk; a few millimetres more outline would help |
+| D8b | The left board is 4 mm longer than Sony's | Everything has a place, microSD included, at 76 % / 72 % full. The extra 4 mm is a guess from photos and must be checked in a real cup |
 | D9 | Every donor pinout is a guess | The schematic is complete, but the pin order on five connectors and eighteen solder pads is unverified |
 
 ## D1. Two boards: MAIN L (left cup) and SUB R (right cup)
@@ -177,17 +180,16 @@ What exists for MAIN L ([details](layout/main-l-layout.md)):
 - **Branch `devboard`** keeps the complete schematic: every test pad, every not-fitted option, the BOOT switch. It is meant for a 100 × 100 mm bring-up board with four mounting holes. That board is not laid out yet.
 - **Production (this branch)** keeps the same schematic, but 57 symbols are marked "not on board": 36 of the 41 test pads, the 20 not-fitted options and the BOOT switch. The circuit and the nets are identical on both branches, so a fix made on one applies cleanly to the other.
 - **What production keeps for flashing and recovery:** pads for +3V3, EN, BOOT, UART RX and TX.
-- **Result:** all 187 MAIN L parts have a place on the stock outline, microSD socket included.
+- **Result:** all 187 MAIN L parts have a place, microSD socket included.
+- **Switching:** `python scripts/layout/variant.py production` or `devboard` sets those flags. Nothing else differs between the two branches' schematics.
 
-**It is still tight.** The top side is 84 % full and the bottom 81 %. Five courtyards overlap the radio module's (two flex connectors and three wire pads, all at Sony's positions). One-sided assembly remains impossible. A placement that full may not route on 6 layers.
+**The board is 4 mm longer than Sony's (decided 2026-12-20).** The bottom edge, where the wire pads are, moves out by 4 mm: 31.9 × 40.6 mm instead of 31.9 × 36.6 mm. Fill drops from 84 % / 81 % to 76 % top and 72 % bottom, which leaves room to route.
 
-**Can the board be bigger?** Probably, by a few millimetres. Teardown photos show free cup floor beside and below the stock board. What limits it:
+- **Why that edge:** teardown photos show free cup floor below the stock board. The right edge is the antenna, next to the cup wall, and the left and top edges carry connectors.
+- **What stays put:** the holes, connectors and wire pads are at Sony's positions, because the donor cables are that long. The donor wires therefore cross the added strip on the top side; parts in the strip go underneath.
+- **What is not known:** whether a post, vent or the feedback mic sits under that strip. It is one number (`GROW_BOTTOM` in `scripts/layout/outline_from_photo.py`); set it to 0 for the stock outline and re-run the placement.
 
-- The relay header, the flex connectors and the wire-pad row have to stay where Sony put them, because the donor cables are that long. The board can grow past them, but the cables then lie across the new area, so only the underside of it is usable.
-- The right edge is the antenna and sits near the cup wall.
-- What is under the free floor (driver vents, posts, the feedback mic) cannot be read from photos.
-
-So the outline stays at Sony's size until a real cup is measured. Growing it afterwards is cheap: the placement is scripted from the outline file.
+Five courtyards still overlap the radio module's (two flex connectors and three wire pads, all at Sony's positions). One-sided assembly remains impossible.
 
 **I did not route it, on purpose.** The outline is uncertain by more than a connector pitch and every donor pinout is a guess. A routed board today would be redone after the first real teardown. The scripts that produced the outline, import and placement are re-runnable, so that work is not lost.
 
@@ -196,6 +198,20 @@ The module is 3.1 mm tall where Sony's parts are about 2 mm: if the cavity does 
 The fabrication files in `exports/` (Gerbers, placement) come from this unrouted study. **Do not order them.**
 
 ## D9. What is assumed about the donor
+
+> [!WARNING]
+> **Nothing in this table has been measured.** Work through it with a multimeter and calipers on a real unit before ordering. For each connector: count the contacts, measure the pitch, note which side the contacts face, and buzz out every pin against the net it is drawn on. A swapped power pin can destroy the donor's parts.
+
+**Checklist, in the order to do it:**
+
+1. Relay cable: wire order at both ends (1:1 or mirrored), which wires are thick, resistance of the power pair.
+2. Battery plug type and polarity; thermistor flex (J807) pinout and resistance at room temperature.
+3. USB daughterboard flex (J809): which contacts are VBUS, GND, D+, D−, CC1, CC2, LED; resistance from CC1 and CC2 to ground.
+4. Button flex (J2), call-mic flex (J3), proximity flex (J4): pinout, supply voltage on the stock board while running.
+5. Wire pads: which pad is which driver, mic and shield wire, in board order.
+6. ANC mic bias voltage on the stock board while running.
+7. Board outlines, hole positions and the free height above and below both boards.
+8. Touch panel flex: number of lines and the row/column split (needed to choose an I2C touch controller, D7).
 
 | Item | Status |
 |---|---|

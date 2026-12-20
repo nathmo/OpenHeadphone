@@ -4,7 +4,7 @@
  "units": "mm",
  "frame": "origin = top-left corner of the outline bounding box, top view (side seen with the outer cover removed), X right, Y down",
  "uncertainty_mm": {
-  "overall_size": 1.1,
+  "overall_size": 1.2,
   "feature_position": "about 1.0 (scale 2.5 % of the distance from the origin, plus 0.2 edge reading, plus lens/tilt effects up to 0.3)",
   "largest_hole_disagreement_between_photos": 0.33
  },
@@ -84,8 +84,13 @@
  },
  "size": [
   31.9,
+  40.6
+ ],
+ "stock_size": [
+  31.9,
   36.6
  ],
+ "grown": "bottom edge moved out by 4.0 mm beyond the stock outline (provisional, not measured); holes, connectors and wire pads are at the stock positions",
  "outline": [
   {
    "x": 0.0,
@@ -99,37 +104,37 @@
   },
   {
    "x": 31.9,
-   "y": 36.1,
+   "y": 40.1,
    "r": 0.5
   },
   {
    "x": 28.0,
-   "y": 36.1,
+   "y": 40.1,
    "r": 0.0
   },
   {
    "x": 28.0,
-   "y": 36.6,
+   "y": 40.6,
    "r": 0.0
   },
   {
    "x": 5.8,
-   "y": 36.6,
+   "y": 40.6,
    "r": 0.0
   },
   {
    "x": 5.8,
-   "y": 36.1,
+   "y": 40.1,
    "r": 0.0
   },
   {
    "x": 2.9,
-   "y": 36.1,
+   "y": 40.1,
    "r": 0.0
   },
   {
    "x": 0.0,
-   "y": 32.65,
+   "y": 36.65,
    "r": 0.0
   }
  ],

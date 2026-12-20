@@ -4448,6 +4448,45 @@
 		)
 		(uuid "4c97b0ee-523c-5384-b730-e3c3e4a69be8")
 	)
+	(text "DO NOT ORDER BEFORE A REAL TEARDOWN"
+		(exclude_from_sim no)
+		(at 248.92 21.59 0)
+		(effects
+			(font
+				(size 4 4)
+				(bold yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3468e818-563d-51e5-bd52-54324d5bf1a3")
+	)
+	(text "Every donor pinout (J1-J4, J801, J807, J809, all wire pads) and the board"
+		(exclude_from_sim no)
+		(at 248.92 27.94 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0c389c4f-4ad3-5b7a-960e-af61794f9cf7")
+	)
+	(text "outline are ASSUMED from photos. Checklist: D9 in docs/decisions.md."
+		(exclude_from_sim no)
+		(at 248.92 31.75 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 200 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "645b5e77-9e5a-5887-b279-ad7a768068ca")
+	)
 	(text "OpenHeadphone rev A: MAIN L and SUB R"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)

@@ -545,18 +545,18 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.15,
-        "diff_pair_gap": 0.25,
+        "clearance": 0.127,
+        "diff_pair_gap": 0.15,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.13,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "Analog",
-        "pcb_color": "rgba(60, 200, 90, 0.800)",
-        "priority": 3,
+        "name": "USB",
+        "pcb_color": "rgba(0, 160, 255, 0.800)",
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.15,
+        "track_width": 0.13,
         "tuning_profile": "",
         "via_diameter": 0.45,
         "via_drill": 0.2,
@@ -602,18 +602,18 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.127,
-        "diff_pair_gap": 0.15,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.13,
+        "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "USB",
-        "pcb_color": "rgba(0, 160, 255, 0.800)",
-        "priority": 0,
+        "name": "Analog",
+        "pcb_color": "rgba(60, 200, 90, 0.800)",
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.13,
+        "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.45,
         "via_drill": 0.2,
@@ -965,6 +965,34 @@
     [
       "5636373b-162e-50fe-939d-e4413bafc4ad",
       "Root"
+    ],
+    [
+      "046b0fbf-5a49-51cb-b030-18faad507a14",
+      "2  Power, relay cable, buttons"
+    ],
+    [
+      "a533bf8e-1b4a-5c8c-9a28-65a1db979cbb",
+      "3  ESP32-S31 module"
+    ],
+    [
+      "06b1ac36-5585-5877-9b62-8110a1f60ab1",
+      "4  microSD"
+    ],
+    [
+      "e4abba7d-3972-5b7d-8569-a0b8340c1bdc",
+      "5  ANC codec"
+    ],
+    [
+      "168611e3-9fda-5565-9795-c94082483c63",
+      "6  Mics and headphone outputs"
+    ],
+    [
+      "f6572cc8-7418-5065-b694-8987a57c10f1",
+      "7  Aux input"
+    ],
+    [
+      "2a10367b-5c19-5102-9d7e-e0a442ca8423",
+      "8  SUB R (right cup)"
     ]
   ],
   "text_variables": {},
