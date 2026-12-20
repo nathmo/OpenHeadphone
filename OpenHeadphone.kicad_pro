@@ -282,12 +282,12 @@
   "erc": {
     "erc_exclusions": [
       [
-        "lib_symbol_mismatch|635000|2438400|f0f05a23-8413-59f3-a829-e5ecc0906d23|00000000-0000-0000-0000-000000000000|/5636373b-162e-50fe-939d-e4413bafc4ad|/",
-        "KiCad compares pins by number; this connector symbol draws both sides of each contact with the same number on purpose (duplicate_pin_numbers_are_jumpers)."
+        "lib_symbol_mismatch|1193800|2438400|8a4a1459-c094-5fa1-8e79-c74980a7d4be|00000000-0000-0000-0000-000000000000|||",
+        ""
       ],
       [
-        "lib_symbol_mismatch|1193800|2438400|8a4a1459-c094-5fa1-8e79-c74980a7d4be|00000000-0000-0000-0000-000000000000|/5636373b-162e-50fe-939d-e4413bafc4ad|/",
-        "KiCad compares pins by number; this connector symbol draws both sides of each contact with the same number on purpose (duplicate_pin_numbers_are_jumpers)."
+        "lib_symbol_mismatch|635000|2438400|f0f05a23-8413-59f3-a829-e5ecc0906d23|00000000-0000-0000-0000-000000000000|||",
+        ""
       ]
     ],
     "meta": {
