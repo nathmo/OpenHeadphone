@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "openheadphone_jlc") (type "KiCad") (uri "${KIPRJMOD}/lib/openheadphone_jlc.kicad_sym") (options "") (descr "OpenHeadphone parts (JLCPCB-assemblable where possible)"))
+)
